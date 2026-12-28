@@ -1,0 +1,52 @@
+{
+ "base_link": [
+  "base_link_33383F",
+  "base_link_565C64",
+  "base_link_C6CBD0",
+  "base_link_9AA5AD",
+  "base_link_E8762C",
+  "base_link_1D6B4F",
+  "base_link_3E5C8A",
+  "base_link_C8352B",
+  "base_link_14171B",
+  "base_link_C9CDD1"
+ ],
+ "left_thigh": [
+  "left_thigh_565C64",
+  "left_thigh_9AA5AD",
+  "left_thigh_C6CBD0",
+  "left_thigh_33383F"
+ ],
+ "left_shank": [
+  "left_shank_33383F",
+  "left_shank_565C64",
+  "left_shank_C6CBD0",
+  "left_shank_9AA5AD",
+  "left_shank_E8762C"
+ ],
+ "left_wheel": [
+  "left_wheel_565C64",
+  "left_wheel_9AA5AD",
+  "left_wheel_33383F",
+  "left_wheel_1B1C1E"
+ ],
+ "right_thigh": [
+  "right_thigh_565C64",
+  "right_thigh_9AA5AD",
+  "right_thigh_C6CBD0",
+  "right_thigh_33383F"
+ ],
+ "right_shank": [
+  "right_shank_33383F",
+  "right_shank_565C64",
+  "right_shank_C6CBD0",
+  "right_shank_9AA5AD",
+  "right_shank_E8762C"
+ ],
+ "right_wheel": [
+  "right_wheel_565C64",
+  "right_wheel_9AA5AD",
+  "right_wheel_33383F",
+  "right_wheel_1B1C1E"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "part": "B01",
+ "load": "hip bearing reaction with the full sideways couple; side plate and lower deck from CAD, gear housing, motor can with foot and motor plate as plain rings, all bonded; deck clamped on the robot centre plane, plate top held sideways at the two power shelf screws",
+ "material": {
+  "E": 1900.0,
+  "nu": 0.36,
+  "limit": 33.0,
+  "weak": 18.0,
+  "note": "typical printed ABS, estimate: 33 MPa along beads, 18 MPa across layers"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 10.0,
+   "tets": 19098,
+   "dofs": 112296,
+   "volume_mm3": 119781.77250376542,
+   "p99_MPa": 10.142917614927946,
+   "p999_MPa": 16.18825530187785,
+   "layer_p999_MPa": 14.868815645763402,
+   "peak_MPa": 37.854495675036866,
+   "peak_at_mm": [
+    -34.5,
+    29.5,
+    39.5
+   ],
+   "disp_mm": 4.543324898934117,
+   "reaction_error_N": 1.5031798522098208e-08,
+   "solve_s": 1.8
+  },
+  {
+   "size_mm": 7.0,
+   "tets": 23604,
+   "dofs": 138099,
+   "volume_mm3": 119480.86562316018,
+   "p99_MPa": 9.987247063217112,
+   "p999_MPa": 15.985770710694304,
+   "layer_p999_MPa": 15.050577049731775,
+   "peak_MPa": 34.10801523905211,
+   "peak_at_mm": [
+    9.6,
+    29.0,
+    41.4
+   ],
+   "disp_mm": 4.708643247113943,
+   "reaction_error_N": 6.6362320900703694e-09,
+   "solve_s": 2.2
+  }
+ ],
+ "print_factor": 1.0,
+ "printed_p999_MPa": 15.985770710694304,
+ "printed_disp_mm": 4.708643247113943,
+ "sf_strong": 2.0643358770261457,
+ "sf_layers": 1.1959674330440897,
+ "mesh_change_percent": -1.2508116990226692,
+ "step_sha256": "90ed74de8588accefc652f6ce502762a49f22b4d5d79f09bf561d31fbc48c7fb"
+}

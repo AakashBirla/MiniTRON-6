@@ -1,0 +1,1 @@
+{ "name": "mt6_common", "version": "1.0.0", "description": "Hardware-independent logic shared by all MiniTRON-6 boards and the host tests", "frameworks": "*", "platforms": "*" }

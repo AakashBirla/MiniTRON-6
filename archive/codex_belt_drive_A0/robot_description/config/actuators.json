@@ -1,0 +1,54 @@
+{
+  "motor": {
+    "kv": 360,
+    "kt": 0.026526,
+    "resistance": 0.2,
+    "continuous_A": 3,
+    "peak_A": 5,
+    "peak_s": 0.2,
+    "inertia": 1.8e-05,
+    "mass": 0.092,
+    "voltage": 14.8
+  },
+  "drive": {
+    "hip": {
+      "ratio": 16,
+      "efficiency": 0.8,
+      "effort": 1.6977,
+      "speed": 5.235,
+      "damping": 0.005,
+      "friction": 0.025
+    },
+    "knee": {
+      "ratio": 16,
+      "efficiency": 0.8,
+      "effort": 1.6977,
+      "speed": 5.235,
+      "damping": 0.005,
+      "friction": 0.025
+    },
+    "wheel": {
+      "ratio": 4,
+      "efficiency": 0.9,
+      "effort": 0.4775,
+      "speed": 20.94,
+      "damping": 0.001,
+      "friction": 0.008
+    }
+  },
+  "limits": {
+    "hip": [
+      -0.35,
+      1.2
+    ],
+    "knee": [
+      -1.85,
+      -0.12
+    ],
+    "wheel": null
+  },
+  "simulation": {
+    "dt": 0.0025,
+    "decimation": 4
+  }
+}

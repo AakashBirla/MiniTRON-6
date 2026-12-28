@@ -1,0 +1,15 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.pio/
+
+# Built by scripts/package.py, published as a GitHub release
+dist/
+
+# Training output
+logs/
+outputs/

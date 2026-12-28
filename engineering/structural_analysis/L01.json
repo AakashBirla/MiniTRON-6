@@ -1,0 +1,59 @@
+{
+ "part": "L01",
+ "load": "same rod force, perpendicular to the crank",
+ "material": {
+  "E": 69000.0,
+  "nu": 0.33,
+  "limit": 276.0,
+  "weak": 276.0,
+  "note": "6061-T6 handbook yield"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 3.0,
+   "tets": 6176,
+   "dofs": 33927,
+   "volume_mm3": 3330.1225562626696,
+   "p99_MPa": 19.800569313442683,
+   "p999_MPa": 26.98298831372697,
+   "layer_p999_MPa": 16.83199865583473,
+   "peak_MPa": 40.513101534825694,
+   "peak_at_mm": [
+    12.2,
+    65.7,
+    18.5
+   ],
+   "disp_mm": 0.010720900199043096,
+   "reaction_error_N": 1.152144676302946e-11,
+   "solve_s": 0.8
+  },
+  {
+   "size_mm": 2.0,
+   "tets": 8684,
+   "dofs": 46110,
+   "volume_mm3": 3322.7237029949183,
+   "p99_MPa": 19.863494999366374,
+   "p999_MPa": 28.91910731783781,
+   "layer_p999_MPa": 17.183072369631244,
+   "peak_MPa": 42.08153086651116,
+   "peak_at_mm": [
+    12.3,
+    65.7,
+    18.5
+   ],
+   "disp_mm": 0.010775674521515463,
+   "reaction_error_N": 1.8302693449024663e-11,
+   "solve_s": 2.1
+  }
+ ],
+ "print_factor": 1.0,
+ "printed_p999_MPa": 28.91910731783781,
+ "printed_disp_mm": 0.010775674521515463,
+ "sf_strong": 9.543863057963701,
+ "sf_layers": 16.062319593543275,
+ "mesh_change_percent": 7.175332033649817,
+ "step_sha256": "aefb7994fd16ebe4f700f146acc2ac173af7f2b83eecd214789e5eec32b6dffd"
+}

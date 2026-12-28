@@ -1,0 +1,26 @@
+== CAN bus load at 1 Mbit/s ==
+Safety                   1 x 2 byte at  20 Hz:  0.13 % without stuffing,  0.15 % worst case
+Command left and right   2 x 8 byte at 400 Hz:  8.88 % without stuffing, 10.80 % worst case
+Feedback, 6 axes         6 x 8 byte at 400 Hz: 26.64 % without stuffing, 32.40 % worst case
+Health, 6 axes           6 x 8 byte at  10 Hz:  0.67 % without stuffing,  0.81 % worst case
+MasterStatus             1 x 8 byte at  10 Hz:  0.11 % without stuffing,  0.14 % worst case
+sum                      36.4 % to 44.3 %
+one tick: 2 commands + 6 answers = 1.08 ms of 2.5 ms, plus one slow burst of 7 frames 0.94 ms every 100 ms: still inside the tick
+a stop frame waits at most for the frame that is on the wire: 0.135 + 0.075 ms
+
+== From body movement to motor torque ==
+gyro low-pass filter, setting 1 (register map: 1.9 ms)          1.90 to  1.90 ms
+age of the 1 kHz sample                                         0.00 to  1.00 ms
+I2C burst of 14 bytes at 400 kHz, 0.39 ms on the wire           0.39 to  0.54 ms
+filter and balance controller                                   0.03 to  0.10 ms
+two command frames                                              0.22 to  0.41 ms
+driver: CAN task and FOC loop                                   0.05 to  0.40 ms
+current loop, 300 Hz bandwidth goal                             0.50 to  1.00 ms
+sum                                                             3.09 to  5.35 ms, then the command is held for one tick of 2.5 ms
+joint angles and speeds come from the answer to the previous command, so they are about 1.5 to 2.5 ms old
+
+== Neural network on the 240 MHz ESP32, 100 Hz ==
+cycles per multiply-add from the esp-dsp benchmark, 256-point float dot product: 5.1 for plain C at -O2, 16 at -Os
+29-64-64-6           6336 multiply-adds, 1.27 Mflop/s,  25.3 kB of RAM, estimated 0.17 to 0.56 ms
+29-128-96-64-6      22528 multiply-adds, 4.51 Mflop/s,  89.1 kB of RAM, estimated 0.55 to 1.80 ms
+budget inside a tick after IMU and filter: about 1.6 ms. The firmware is built with -O2, keeps the weights in RAM and reports the measured time

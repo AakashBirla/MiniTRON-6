@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniTRON-6 interactive viewer</title>
+<link rel="icon" href="data:,">
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" tabindex="0" aria-label="3D view of the robot. Arrow keys turn the view, plus and minus zoom."></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <p id="banner" hidden>Kinematic animation, not a physics simulation</p>
+  <p id="loading" role="status">Loading the model</p>
+  <section id="card" aria-live="polite" aria-label="Selected part" hidden>
+    <button type="button" id="card-close" aria-label="Clear selection">Close</button>
+    <h2 id="card-name"></h2>
+    <dl id="card-list"></dl>
+  </section>
+  <button type="button" id="panel-toggle" aria-expanded="true" aria-controls="panel">Hide controls</button>
+</main>
+<aside id="panel" aria-label="Controls">
+  <header>
+    <h1>MiniTRON-6 interactive viewer</h1>
+    <p>Shows revision {{REVISION}} CAD. No hardware has been built.</p>
+  </header>
+
+  <details open>
+    <summary>View</summary>
+    <div class="grid four" id="views"></div>
+    <div class="row">
+      <label class="check"><input type="checkbox" id="spin"> Auto-rotate</label>
+      <button type="button" id="reset">Reset everything</button>
+    </div>
+  </details>
+
+  <details open>
+    <summary>Posture</summary>
+    <div class="grid three" id="poses"></div>
+    <label class="check"><input type="checkbox" id="mirror" checked> Mirror both legs</label>
+    <label class="check"><input type="checkbox" id="ground" checked> Keep wheels on the ground</label>
+    <div id="legs"></div>
+    <p class="note" id="limit" role="status"></p>
+    <button type="button" id="squat" class="wide" aria-pressed="false">Start slow squat</button>
+    <p class="note">Kinematic animation, not a physics simulation.</p>
+  </details>
+
+  <details open>
+    <summary>Look inside</summary>
+    <label class="slider"><span>Exploded view</span><output id="explode-out"></output>
+      <input type="range" id="explode" min="0" max="100" step="1" value="0"></label>
+    <label class="slider"><span>Shell opacity</span><output id="opacity-out"></output>
+      <input type="range" id="opacity" min="0" max="100" step="5" value="100"></label>
+    <fieldset>
+      <legend>Section cut</legend>
+      <div class="grid four seg" id="axis"></div>
+      <label class="slider"><span id="cut-name">Cut position</span><output id="cut-out"></output>
+        <input type="range" id="cut" min="-100" max="100" step="0.5" value="0" disabled></label>
+      <label class="check"><input type="checkbox" id="flip" disabled> Keep the other half</label>
+    </fieldset>
+  </details>
+
+  <details open>
+    <summary>Show parts</summary>
+    <div class="grid two" id="groups"></div>
+    <div class="grid two"><button type="button" id="all-on">Show all</button><button type="button" id="all-off">Hide all</button></div>
+    <label class="field" for="find">Find a part</label>
+    <select id="find"><option value="">Choose a part</option></select>
+  </details>
+
+  <details open>
+    <summary>Overlays</summary>
+    <label class="check"><input type="checkbox" id="show-axes"> Joint axes</label>
+    <label class="check"><input type="checkbox" id="show-com"> Centre of mass</label>
+    <label class="check"><input type="checkbox" id="show-dims"> Overall dimensions</label>
+    <dl id="numbers">
+      <dt>Size, length x width x height</dt><dd id="n-size"></dd>
+      <dt>Total mass, calculated from CAD</dt><dd id="n-mass"></dd>
+      <dt>Centre of mass above the ground</dt><dd id="n-com"></dd>
+      <dt>Centre of mass, front to back</dt><dd id="n-lead"></dd>
+    </dl>
+  </details>
+  <footer>Drag to turn, scroll or pinch to zoom, right-drag or two fingers to move. Click a part for its details.</footer>
+</aside>
+<!-- This page includes three.js, used under this licence:
+{{LICENCE}}
+-->
+<script type="application/json" id="data">{{DATA}}</script>
+<script type="text/plain" id="geometry">{{GEOMETRY}}</script>
+<script>{{THREE}}</script>
+<script>{{KINEMATICS}}</script>
+<script>{{VIEWER}}</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+cable,quantity,wire,cut_length_mm,note
+"Battery XT60 to power board, + and -",1,12 or 14 AWG silicone,120,"58 A pulse, 40 A fuse"
+"Power board to leg board A, + and -",2,18 AWG silicone or thicker,100,"14 A pulse each, soldered at the board"
+"Power board to leg board B, + and -",2,18 AWG silicone or thicker,120,as above
+"Power board to wheel board, + and -",1,18 AWG silicone,150,10 A short time for both wheels
+"Leg board A to hip motor, 3 phases",2,18 AWG silicone or thicker,140,"12.2 A rms for 0.3 s, no moving joint"
+"Leg board B to knee motor, 3 phases",2,18 AWG silicone or thicker,140,as above
+"Leg board A to hip encoder, 6 cores",2,26 AWG,140,"SPI at 4 MHz, keep 20 mm away from the phases"
+"Leg board B to knee encoder, 6 cores",2,26 AWG,140,as above
+"Wheel board to wheel motor, 3 phases",2,20 AWG extra flexible silicone,670,"3.9 A rms, crosses hip and knee"
+"Wheel board to wheel encoder, 6 cores",2,"28 AWG extra flexible, twisted",670,"SPI at 1 MHz, crosses hip and knee"
+"CAN chain on the top tray, twisted pair",5,26 AWG twisted,90,"CANH and CANL only, no ground wire"
+"Board to its CAN module, 4 cores",5,26 AWG,150,"3.3 V, GND, TX, RX"
+"Master to IMU, 4 cores",1,26 AWG twisted,80,"I2C at 400 kHz, as short as possible"
+"Power board to stop button, 2 cores",1,20 AWG,90,3.8 A precharge pulse and relay coil
+"Power board to master, 8 cores",1,"26 AWG, 5 V and GND 22 AWG",120,"5 V, GND, 3 sense lines, relay, fan, chopper"
+"Power board to fan, 2 cores",1,26 AWG,180,0.2 A

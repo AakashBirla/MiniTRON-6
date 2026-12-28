@@ -1,0 +1,68 @@
+{
+ "time": "2026-12-28T04:37:36+00:00",
+ "checks": [
+  {
+   "name": "Project tests",
+   "covers": "Kinematics, linkage, spring, gears, calculation sheet, STL files, URDF, MJCF, USD, bill of materials",
+   "command": ".venv/bin/python -m pytest -q tests",
+   "passed": true,
+   "result": "59 passed in 3.29s",
+   "seconds": 4.0,
+   "tail": ""
+  },
+  {
+   "name": "Interference, nine poses",
+   "covers": "Exact solid overlaps, watertight meshes, bed size",
+   "command": ".venv/bin/python scripts/check_geometry.py",
+   "passed": true,
+   "result": "not watertight: []  exceed bed: [] 14.8 s",
+   "seconds": 15.7,
+   "tail": ""
+  },
+  {
+   "name": "Floating parts",
+   "covers": "Every part touches the rest of its assembly",
+   "command": ".venv/bin/python scripts/support_graph.py",
+   "passed": true,
+   "result": "instances 582 islands [582]",
+   "seconds": 17.6,
+   "tail": ""
+  },
+  {
+   "name": "Robot description",
+   "covers": "URDF, Xacro, MJCF and USD against CAD",
+   "command": ".venv/bin/python scripts/check_description.py",
+   "passed": true,
+   "result": "21 of 21 passed",
+   "seconds": 3.5,
+   "tail": ""
+  },
+  {
+   "name": "Reduced against closed-loop linkage",
+   "covers": "Error of the training model",
+   "command": ".venv/bin/python engineering/linkage_equivalence.py",
+   "passed": true,
+   "result": "sine, base fixed             travel 1.23 rad, loop error 0.171 mm | exact 1.07%  lab 1.51%  lab_no_coupling 18.78%  naive 19.33%",
+   "seconds": 2.9,
+   "tail": ""
+  },
+  {
+   "name": "Firmware logic on the PC",
+   "covers": "Protocol, limits, state machines, controller, policy code",
+   "command": "bash electronics/firmware/test_host/run_tests.sh",
+   "passed": true,
+   "result": "341857 checks, 0 failed",
+   "seconds": 3.7,
+   "tail": ""
+  },
+  {
+   "name": "ROS check_urdf",
+   "covers": "Second URDF parser",
+   "command": "check_urdf robot_description/urdf/MiniTRON6.urdf",
+   "passed": true,
+   "result": "Successfully Parsed XML",
+   "seconds": 0.0,
+   "tail": ""
+  }
+ ]
+}

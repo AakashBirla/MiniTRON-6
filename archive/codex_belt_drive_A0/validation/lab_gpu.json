@@ -1,0 +1,58 @@
+{
+  "actions": 6,
+  "backend": "ovphysx",
+  "critic": 42,
+  "device": "cuda:0",
+  "envs": 8,
+  "policy": 29,
+  "radius": 0.05464004690939059,
+  "random": {
+    "gyro_peak_rad_s": 5.987288475036621,
+    "mean_reward_per_tick": -0.0063914699931046925,
+    "min_axle_minus_radius_m": -8.791685104370117e-06,
+    "peak_contact_N": [
+      160.4512481689453,
+      212.7236328125
+    ],
+    "resets": 11
+  },
+  "seed": 42,
+  "signed_pulses_rad_s": {
+    "left_hip_joint": [
+      -1.0056078433990479,
+      1.1111729145050049
+    ],
+    "left_knee_joint": [
+      -1.214613676071167,
+      1.295243501663208
+    ],
+    "left_wheel_joint": [
+      -5.016440391540527,
+      4.965937614440918
+    ],
+    "right_hip_joint": [
+      -1.0469350814819336,
+      1.0569508075714111
+    ],
+    "right_knee_joint": [
+      -1.3906641006469727,
+      1.3012630939483643
+    ],
+    "right_wheel_joint": [
+      -5.133110523223877,
+      5.109135627746582
+    ]
+  },
+  "steps_per_regime": 64,
+  "task": "MiniTRON-Balance-v0",
+  "zero": {
+    "gyro_peak_rad_s": 3.212111711502075,
+    "mean_reward_per_tick": 0.006789497698264313,
+    "min_axle_minus_radius_m": -1.3966113328933716e-05,
+    "peak_contact_N": [
+      223.53944396972656,
+      238.19732666015625
+    ],
+    "resets": 8
+  }
+}

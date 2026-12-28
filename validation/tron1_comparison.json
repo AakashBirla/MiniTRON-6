@@ -1,0 +1,20 @@
+{
+ "reference": "LimX Dynamics WF_TRON1A, Apache-2.0",
+ "scale_applied": 0.4990142846357089,
+ "tron1": {
+  "width_over_height": 0.4222483409642483,
+  "length_over_height": 0.40134308563369225,
+  "wheel_dia_over_height": 0.2802687781302595,
+  "hip_height_over_height": 0.7012195920038254
+ },
+ "minitron6": {
+  "width_over_height": 0.4496509639564058,
+  "length_over_height": 0.4476479966060365,
+  "wheel_dia_over_height": 0.2748107390943586,
+  "hip_height_over_height": 0.6995937505436169
+ },
+ "silhouette_iou": {
+  "front": 0.6205274483310814,
+  "side": 0.8089122807017544
+ }
+}

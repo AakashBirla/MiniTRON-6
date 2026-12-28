@@ -1,0 +1,116 @@
+{
+  "revision": "A0",
+  "geometry": {
+    "thigh": 0.15,
+    "shank": 0.15,
+    "wheel_radius": 0.055,
+    "wheel_width": 0.022,
+    "hip_y": 0.086,
+    "knee_y": 0.146,
+    "wheel_y": 0.163,
+    "top": 0.148,
+    "imu": [
+      0,
+      0,
+      0.137
+    ],
+    "bed_mm": [
+      220,
+      220,
+      250
+    ]
+  },
+  "poses": {
+    "stand": [
+      0.26,
+      -0.52,
+      0
+    ],
+    "crouch": [
+      0.9,
+      -1.8,
+      0
+    ],
+    "extend": [
+      0.08,
+      -0.16,
+      0
+    ]
+  },
+  "limits": {
+    "hip": [
+      -0.35,
+      1.2
+    ],
+    "knee": [
+      -1.85,
+      -0.12
+    ],
+    "wheel": null
+  },
+  "motor": {
+    "kv": 360,
+    "kt": 0.026526,
+    "resistance": 0.2,
+    "continuous_A": 3,
+    "peak_A": 5,
+    "peak_s": 0.2,
+    "inertia": 1.8e-05,
+    "mass": 0.092,
+    "voltage": 14.8
+  },
+  "drive": {
+    "hip": {
+      "ratio": 16,
+      "efficiency": 0.8,
+      "effort": 1.6977,
+      "speed": 5.235,
+      "damping": 0.005,
+      "friction": 0.025
+    },
+    "knee": {
+      "ratio": 16,
+      "efficiency": 0.8,
+      "effort": 1.6977,
+      "speed": 5.235,
+      "damping": 0.005,
+      "friction": 0.025
+    },
+    "wheel": {
+      "ratio": 4,
+      "efficiency": 0.9,
+      "effort": 0.4775,
+      "speed": 20.94,
+      "damping": 0.001,
+      "friction": 0.008
+    }
+  },
+  "battery": {
+    "capacity_Ah": 1.5,
+    "nominal_V": 14.8,
+    "min_V": 13.2,
+    "max_V": 16.8,
+    "resistance": 0.06,
+    "mass": 0.189
+  },
+  "contact": {
+    "mu": 0.82,
+    "restitution": 0.04,
+    "offset": 0.002,
+    "rest": 0.0
+  },
+  "simulation": {
+    "dt": 0.0025,
+    "decimation": 4
+  },
+  "transmission": {
+    "pin": 16,
+    "driven": 64,
+    "pitch_mm": 2,
+    "leg_belt_mm": 180,
+    "wheel_belt_mm": 200,
+    "belt_width_mm": 6,
+    "spacing_mm": 60,
+    "stator_y_mm": 29
+  }
+}

@@ -1,0 +1,258 @@
+VERSION "1"
+
+NS_ :
+
+BS_:
+
+BU_: MASTER LEFT_A LEFT_B RIGHT_A RIGHT_B WHEELS
+
+BO_ 16 Safety: 2 MASTER
+ SG_ StopCode : 0|8@1+ (1,0) [0|255] "" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+ SG_ StopCodeInverted : 8|8@1+ (1,0) [0|255] "" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+
+BO_ 24 Home: 6 MASTER
+ SG_ Axes : 0|8@1+ (1,0) [0|63] "" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+ SG_ HomeIq : 8|16@1- (0.001,0) [-32.767|32.767] "A" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+ SG_ HomeSpeed : 24|16@1- (0.005,0) [0|163.835] "rad/s" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+ SG_ Timeout : 40|8@1+ (0.1,0) [0|25.5] "s" LEFT_A,LEFT_B,RIGHT_A,RIGHT_B,WHEELS
+
+BO_ 32 CommandLeft: 8 MASTER
+ SG_ IqA : 0|16@1- (0.001,0) [-32.767|32.767] "A" LEFT_A,LEFT_B,WHEELS
+ SG_ IqB : 16|16@1- (0.001,0) [-32.767|32.767] "A" LEFT_A,LEFT_B,WHEELS
+ SG_ IqW : 32|16@1- (0.001,0) [-32.767|32.767] "A" LEFT_A,LEFT_B,WHEELS
+ SG_ Mode : 48|3@1+ (1,0) [0|3] "" LEFT_A,LEFT_B,WHEELS
+ SG_ ClearFaults : 51|1@1+ (1,0) [0|1] "" LEFT_A,LEFT_B,WHEELS
+ SG_ Version : 52|4@1+ (1,0) [0|15] "" LEFT_A,LEFT_B,WHEELS
+ SG_ Counter : 56|4@1+ (1,0) [0|15] "" LEFT_A,LEFT_B,WHEELS
+ SG_ CounterInverted : 60|4@1+ (1,0) [0|15] "" LEFT_A,LEFT_B,WHEELS
+
+BO_ 33 CommandRight: 8 MASTER
+ SG_ IqA : 0|16@1- (0.001,0) [-32.767|32.767] "A" RIGHT_A,RIGHT_B,WHEELS
+ SG_ IqB : 16|16@1- (0.001,0) [-32.767|32.767] "A" RIGHT_A,RIGHT_B,WHEELS
+ SG_ IqW : 32|16@1- (0.001,0) [-32.767|32.767] "A" RIGHT_A,RIGHT_B,WHEELS
+ SG_ Mode : 48|3@1+ (1,0) [0|3] "" RIGHT_A,RIGHT_B,WHEELS
+ SG_ ClearFaults : 51|1@1+ (1,0) [0|1] "" RIGHT_A,RIGHT_B,WHEELS
+ SG_ Version : 52|4@1+ (1,0) [0|15] "" RIGHT_A,RIGHT_B,WHEELS
+ SG_ Counter : 56|4@1+ (1,0) [0|15] "" RIGHT_A,RIGHT_B,WHEELS
+ SG_ CounterInverted : 60|4@1+ (1,0) [0|15] "" RIGHT_A,RIGHT_B,WHEELS
+
+BO_ 64 MasterStatus: 8 MASTER
+ SG_ MasterState : 0|4@1+ (1,0) [0|6] "" Vector__XXX
+ SG_ RelayOn : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ StopPressed : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AllHomed : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ProtocolVersion : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ BatteryVoltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ BusVoltage : 32|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ MasterFaults : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 257 FeedbackLeftA: 8 LEFT_A
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 258 FeedbackLeftB: 8 LEFT_B
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 259 FeedbackRightA: 8 RIGHT_A
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 260 FeedbackRightB: 8 RIGHT_B
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 261 FeedbackLeftW: 8 WHEELS
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 262 FeedbackRightW: 8 WHEELS
+ SG_ Angle : 0|16@1- (0.0001,0) [-3.2767|3.2767] "rad" MASTER
+ SG_ Speed : 16|16@1- (0.005,0) [-163.835|163.835] "rad/s" MASTER
+ SG_ Iq : 32|16@1- (0.001,0) [-32.767|32.767] "A" MASTER
+ SG_ State : 48|3@1+ (1,0) [0|5] "" MASTER
+ SG_ Homed : 51|1@1+ (1,0) [0|1] "" MASTER
+ SG_ Limiting : 52|1@1+ (1,0) [0|1] "" MASTER
+ SG_ AnyFault : 53|1@1+ (1,0) [0|1] "" MASTER
+ SG_ CounterEcho : 56|4@1+ (1,0) [0|15] "" MASTER
+
+BO_ 513 HealthLeftA: 8 LEFT_A
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+BO_ 514 HealthLeftB: 8 LEFT_B
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+BO_ 515 HealthRightA: 8 RIGHT_A
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+BO_ 516 HealthRightB: 8 RIGHT_B
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+BO_ 517 HealthLeftW: 8 WHEELS
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+BO_ 518 HealthRightW: 8 WHEELS
+ SG_ Vbus : 0|16@1+ (0.001,0) [0|65] "V" MASTER
+ SG_ FaultEncoder : 16|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMagnet : 17|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvercurrent : 18|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCurrentSense : 19|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultOvervoltage : 20|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultUndervoltage : 21|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultMotorHot : 22|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultBoardHot : 23|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanTimeout : 24|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultCanBusOff : 25|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultNotCalibrated : 26|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultHoming : 27|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultRange : 28|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultConfig : 29|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultLoopSlow : 30|1@1+ (1,0) [0|1] "" MASTER
+ SG_ FaultStop : 31|1@1+ (1,0) [0|1] "" MASTER
+ SG_ MotorTemp : 32|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ BoardTemp : 40|8@1+ (1,-40) [-40|215] "degC" MASTER
+ SG_ I2tUsed : 48|8@1+ (1,0) [0|100] "%" MASTER
+ SG_ LoopRate : 56|8@1+ (0.1,0) [0|25.5] "kHz" MASTER
+
+CM_ "MiniTRON-6, classic CAN 2.0A, 1 Mbit/s, 11-bit identifiers. Currents are Iq amplitudes: I_dc = 0.866 * Iq.";
+CM_ BO_ 16 "Go is exactly 0x00 0xFF. Everything else means stop.";
+CM_ SG_ 513 BoardTemp "-40 means that no sensor is fitted.";
+VAL_ 32 Mode 0 "Off" 1 "Brake" 2 "Home" 3 "Torque" ;
+VAL_ 33 Mode 0 "Off" 1 "Brake" 2 "Home" 3 "Torque" ;
+VAL_ 64 MasterState 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Ready" 4 "Armed" 5 "Sitting" 6 "Fault" ;
+VAL_ 257 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;
+VAL_ 258 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;
+VAL_ 259 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;
+VAL_ 260 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;
+VAL_ 261 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;
+VAL_ 262 State 0 "Boot" 1 "Disarmed" 2 "Homing" 3 "Armed" 4 "Braking" 5 "Fault" ;

@@ -1,0 +1,59 @@
+{
+ "part": "W01",
+ "load": "radial contact load with side load, shared by a 50 degree arc under the 6 mm tread",
+ "material": {
+  "E": 1900.0,
+  "nu": 0.36,
+  "limit": 33.0,
+  "weak": 18.0,
+  "note": "typical printed ABS, estimate: 33 MPa along beads, 18 MPa across layers"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 6.0,
+   "tets": 12482,
+   "dofs": 72429,
+   "volume_mm3": 70720.43713784225,
+   "p99_MPa": 3.31808798218774,
+   "p999_MPa": 5.253141545328493,
+   "layer_p999_MPa": 1.798211212886557,
+   "peak_MPa": 8.559113840004489,
+   "peak_at_mm": [
+    -18.1,
+    99.9,
+    3.3
+   ],
+   "disp_mm": 0.7244602144796946,
+   "reaction_error_N": 1.5426692745258183e-10,
+   "solve_s": 1.7
+  },
+  {
+   "size_mm": 4.0,
+   "tets": 20514,
+   "dofs": 117285,
+   "volume_mm3": 71166.22619923604,
+   "p99_MPa": 3.467574686788963,
+   "p999_MPa": 5.131355011545541,
+   "layer_p999_MPa": 1.9623812081901637,
+   "peak_MPa": 10.602894387522035,
+   "peak_at_mm": [
+    -11.4,
+    103.3,
+    13.7
+   ],
+   "disp_mm": 0.7560010835520886,
+   "reaction_error_N": 3.140880508665655e-10,
+   "solve_s": 3.5
+  }
+ ],
+ "print_factor": 1.0,
+ "printed_p999_MPa": 5.131355011545541,
+ "printed_disp_mm": 0.7560010835520886,
+ "sf_strong": 6.431049873912456,
+ "sf_layers": 9.172529743393119,
+ "mesh_change_percent": -2.3183562204078467,
+ "step_sha256": "8aa5c4ecb7048a6dbd0d717189e9c41eda45499e301e1bd7af4beb0abaaa4701"
+}

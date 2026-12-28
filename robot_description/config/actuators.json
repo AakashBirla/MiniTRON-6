@@ -1,0 +1,74 @@
+{
+ "motor": {
+  "model": "5010-360KV 12N14P",
+  "kv": 360,
+  "kt": 0.026526,
+  "pole_pairs": 7,
+  "resistance": 0.5,
+  "continuous_A": 4.0,
+  "peak_A": 15.0,
+  "peak_s": 0.3,
+  "saturation_at_20A": 0.1,
+  "inertia": 2.2e-05,
+  "mass": 0.092,
+  "voltage": 14.8,
+  "thermal_K_per_W": 8.0,
+  "thermal_capacity_J_per_K": 45.0
+ },
+ "drive": {
+  "hip": {
+   "ratio": 5.5,
+   "efficiency": 0.85,
+   "peak_A": 15.0,
+   "effort": 1.7561,
+   "speed": 40.0,
+   "damping": 0.006,
+   "friction": 0.05
+  },
+  "knee": {
+   "ratio": 5.5,
+   "efficiency": 0.85,
+   "peak_A": 15.0,
+   "effort": 1.7561,
+   "speed": 40.0,
+   "damping": 0.006,
+   "friction": 0.05
+  },
+  "wheel": {
+   "ratio": 5.5,
+   "efficiency": 0.85,
+   "peak_A": 4.76,
+   "effort": 0.5869,
+   "speed": 60.0,
+   "damping": 0.002,
+   "friction": 0.03
+  }
+ },
+ "limits": {
+  "hip": [
+   -0.2,
+   1.22
+  ],
+  "knee": [
+   -2.2,
+   -0.22
+  ],
+  "shin": [
+   -1.25,
+   0.17
+  ],
+  "wheel": null
+ },
+ "knee_spring": {
+  "preload_N": 18.0,
+  "rate_N_m": 1000.0,
+  "free_knee_deg": 12.0,
+  "anchor_x": -0.022,
+  "anchor_z": 0.045,
+  "lever_radius": 0.024
+ },
+ "simulation": {
+  "dt": 0.0025,
+  "decimation": 4
+ }
+}

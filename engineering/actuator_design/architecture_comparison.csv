@@ -1,0 +1,8 @@
+layout,leg_inertia_kgm2,hold_heat_W_per_leg,transmission_compliance,extra_cost_INR_estimate,machining,impact_tolerance,simulation
+"Serial, knee motor on the knee",0.0477813,52.906,direct,0,low,poor,exact in URDF
+"Serial, knee motor on thigh top with belt 1:1",0.0413293,52.906,belt stretch,1500,medium,fair,exact in URDF
+"Both in torso, belt to knee (codex A0 idea)",0.0405813,77.2485,"belt stretch, idlers",2600,medium,good,coupling needed
+"Five-bar, two hip motors, wheel motor at foot",0.0414063,77.2485,extra pivots,1800,medium,good,closed loop
+Coaxial hollow shaft,0.0405813,77.2485,direct,5000,high,good,coupling needed
+"CHOSEN: both in torso, double parallelogram + spring",0.0402813,3.8594,rod bearings only,3300,medium,good,"coupling + spring, error below 2 percent"
+Same without spring,0.0402813,77.2485,rod bearings only,2800,medium,good,coupling

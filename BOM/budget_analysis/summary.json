@@ -1,0 +1,20 @@
+{
+ "design_A_total": 59130.61,
+ "allowances": 16597.0,
+ "verified_listing_share": 0.719,
+ "plus20_on_allowances": 62450.01,
+ "original_limit": 50000,
+ "original_target": 45000,
+ "over_limit": 9130.61,
+ "by_category": {
+  "Motors and drives": 27632.74,
+  "Control": 3440.34,
+  "Power and safety": 10808.39,
+  "Gearbox and joints": 7679.16,
+  "Structure": 5709.08,
+  "Fasteners": 2610.9,
+  "Shipping": 1250.0
+ },
+ "design_B_low": 330443,
+ "design_B_high": 397443
+}

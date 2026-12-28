@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minitron6-lab"
+version = "0.1.0"
+description = "MiniTRON-6 external manager environments for Isaac Lab 3.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["gymnasium>=1"]
+
+[tool.setuptools.packages.find]
+where = ["source"]
+
+[tool.setuptools.package-data]
+mt6lab = ["*.usda", "*.json"]

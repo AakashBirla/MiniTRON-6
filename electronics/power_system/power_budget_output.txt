@@ -1,0 +1,138 @@
+== 1. Motor currents =====================================================================
+leg peak        15.00 A equivalent DC = 17.32 A phase amplitude = 12.25 A rms, copper loss  112.5 W
+leg continuous   4.00 A equivalent DC =  4.62 A phase amplitude =  3.27 A rms, copper loss    8.0 W
+wheel peak       4.76 A equivalent DC =  5.50 A phase amplitude =  3.89 A rms, copper loss   11.3 W
+leg I2t reserve above continuous: (15^2-4^2)*0.3 s = 62.7 A2s
+winding temperature step for one 0.3 s peak: 0.75 K (heat capacity 45 J/K, estimate in design.json)
+continuous rise at 4 A: 64 K
+
+== 2. Bus power and battery current ======================================================
+stand   hold: motor A  0.3 A, motor B  2.8 A, copper   7.7 W for both legs
+crouch  hold: motor A  5.0 A, motor B  7.4 A, copper  80.0 W for both legs
+extend  hold: motor A  0.5 A, motor B  1.9 A, copper   3.8 W for both legs
+electronics without motors: 6.0 W (5 driver boards x 0.6 W + 3 W on the 5 V rail)
+four leg motors at the peak current, battery plus wiring resistance 67 mohm
+  rest 16.8 V, speed from jump_sim        :  642 W, bus 13.65 V, battery 47.1 A
+  rest 16.8 V, voltage limited worst case :  744 W, bus 12.95 V, battery 57.5 A
+  rest 14.8 V, speed from jump_sim        :  630 W, bus 10.94 V, battery 57.5 A
+  rest 14.8 V, voltage limited worst case :  630 W, bus 10.94 V, battery 57.5 A
+  rest 13.2 V, speed from jump_sim        :  538 W, bus  9.34 V, battery 57.6 A
+  rest 13.2 V, voltage limited worst case :  538 W, bus  9.34 V, battery 57.6 A
+design pulse current: 58 A for 0.2 s
+per leg driver, worst DC input current: 14.2 A (duty 0.95 x 15 A)
+
+== 3. Fuse, connector and relay against the pulse ========================================
+40 A ATOF fuse: 144 % of rating. Littelfuse table: 135 % opens after 0.75 s or later, 200 % after 0.15 s or later
+30 A ATOF fuse: 192 % of rating, so it may open near 0.15 s, too close to a 0.2 s pulse
+log interpolation, minimum opening time of the 40 A fuse at 58 A: about 0.57 s
+short circuit current from the battery model: 251 A, fuse interrupt rating 1000 A at 32 V
+XT60: 30 A rated, 60 A momentary (Amass sheet). 58 A is at that limit, so the firmware power limiter must stay on
+
+== 4. Wires: resistance, voltage drop and adiabatic heating ==============================
+  battery trunk, out and back     AWG12  3.31 mm2 0.30 m   1.56 mohm,  57.6 A: drop    90 mV, heating  0.30 K in 0.2 s
+  leg driver feed, out and back   AWG16  1.31 mm2 0.36 m   4.73 mohm,  14.2 A: drop    67 mV, heating  0.12 K in 0.2 s
+  leg driver feed, out and back   AWG18  0.82 mm2 0.36 m   7.52 mohm,  14.2 A: drop   107 mV, heating  0.30 K in 0.2 s
+  leg motor phase, one wire       AWG16  1.31 mm2 0.22 m   2.89 mohm,  12.2 A: drop    35 mV, heating  0.13 K in 0.3 s
+  leg motor phase, one wire       AWG18  0.82 mm2 0.22 m   4.60 mohm,  12.2 A: drop    56 mV, heating  0.33 K in 0.3 s
+  wheel motor phase, one wire     AWG20  0.52 mm2 0.75 m  24.92 mohm,   3.9 A: drop    97 mV, heating  0.28 K in 1.0 s
+
+== 5. Bulk capacitance ===================================================================
+  Mega: 4 x 519 uF already on the boards
+  V2.0 dual: 1 x 503 uF already on the boards
+  on the boards 2578 uF + 2000 uF on the power board = 4578 uF nominal
+  wiring energy 0.5*L*I^2 with 1 uH and 58 A = 1.7 mJ, bus rise at 16.8 V = 22 mV
+  inverter ripple current, worst case about 0.61 x phase rms = 7.5 A rms per leg board during the 0.2 s pulse
+  the 470 uF part on a Mega alone would see 319 mV peak to peak at 25 kHz plus its ESR drop
+  energy from 16.8 V to 25 V in 4578 uF: 0.78 J
+
+== 6. Precharge ==========================================================================
+  R1 3.9 ohm and the PTC: 4.21 to 4.62 ohm. Inrush 3.8 A, time constant 21 ms, 95 % after 63 ms, resistor energy 0.65 J
+  battery 16.8 V, 3.0 W of driver logic,  4.6 ohm and two Schottky diodes: settles at 15.2 V = 90 % of the battery, 0.20 A
+  battery 16.8 V, 3.0 W of driver logic, 10.0 ohm and two Schottky diodes: settles at 13.9 V = 83 % of the battery, 0.22 A
+  battery 16.8 V, 3.0 W of driver logic, 47.0 ohm and two Schottky diodes: no stable point, the boards brown out for ever
+  battery 14.8 V, 3.0 W of driver logic,  4.6 ohm and two Schottky diodes: settles at 13.0 V = 88 % of the battery, 0.23 A
+  battery 14.8 V, 3.0 W of driver logic, 10.0 ohm and two Schottky diodes: settles at 11.5 V = 78 % of the battery, 0.26 A
+  battery 14.8 V, 3.0 W of driver logic, 47.0 ohm and two Schottky diodes: no stable point, the boards brown out for ever
+  battery 13.2 V, 3.0 W of driver logic,  4.6 ohm and two Schottky diodes: settles at 11.3 V = 85 % of the battery, 0.27 A
+  battery 13.2 V, 3.0 W of driver logic, 10.0 ohm and two Schottky diodes: settles at 9.3 V = 70 % of the battery, 0.32 A
+  battery 13.2 V, 3.0 W of driver logic, 47.0 ohm and two Schottky diodes: no stable point, the boards brown out for ever
+  the relay closes above 80 % of the battery (firmware). Residual step at 80 %: 3.4 V, limited by 67 mohm to 50 A for 0.31 ms (relay make rating 120 A)
+  relay commanded on but contact open: homing adds about 6 W, then the bus is 71 to 67 % of 14.8 V. Firmware limit 85 %
+  shorted bus. F8 alone (2 A) is not enough, the PTC in series with R1 limits the energy:
+    16.8 V: 3.8 A,  57 W in R1. F8 alone at 191 %: up to 9 s, 493 J. PTC: 3.8 s, 218 J = 78 % of the limit of a 10 W part, 112 % of a 7 W part, 156 % of a 5 W part
+    13.2 V: 3.0 A,  34 W in R1. F8 alone at 148 %: up to 189 s, 6484 J. PTC: 6.4 s, 218 J = 70 % of the limit of a 10 W part, 100 % of a 7 W part, 140 % of a 5 W part
+    12.0 V: 2.7 A,  28 W in R1. F8 alone at 134 %: may never open. PTC: 7.8 s, 218 J = 70 % of the limit of a 10 W part, 100 % of a 7 W part, 140 % of a 5 W part
+
+== 7. Relay coil =========================================================================
+  bus 16.8 V: coil 13.5 V, 150 mA, series resistor 0.49 W
+  bus 14.8 V: coil 11.9 V, 132 mA, series resistor 0.38 W
+  bus 13.2 V: coil 10.6 V, 118 mA, series resistor 0.31 W
+  bus 11.0 V: coil  8.8 V, 98 mA, series resistor 0.21 W
+
+== 8. Regeneration and brake chopper =====================================================
+  largest electrical power a motor can push into the bus is (kt*w)^2/(4R), at I = kt*w/(2R)
+  all six motors at their speed limits, design.json resistance 0.50 ohm: 129 W
+  all six motors at their speed limits, half that resistance 0.25 ohm: 208 W
+  chopper 2 x 3.9 ohm in parallel at 18.6 V absorbs 177 W (89 W each) and draws 9.5 A
+  comparator divider 100k over 15k+680R, feedback 1.5M, reference 2.495 V: on at 18.57 V, off at 17.77 V
+  with 1 % resistors and a 1 % reference the turn-on point is between 18.07 and 19.09 V
+  rotor kinetic energy at full speed, all motors: 4.5 J. Fall energy m*g*0.1 m = 3.6 J, most of it lost in copper and structure
+  all kinetic and fall energy at 0.6 m/s (command limit of the firmware):  8.7 J = one pulse of  49 ms,  4.4 J in each resistor, fuse I2t  4.5 A2s (3 A mini fuse melts at 9.4 or more)
+  all kinetic and fall energy at 1.5 m/s (after a push, estimate): 12.1 J = one pulse of  68 ms,  6.1 J in each resistor, fuse I2t  6.2 A2s (3 A mini fuse melts at 9.4 or more)
+  all kinetic and fall energy at 3.8 m/s (wheel speed limit, runaway): 34.4 J = one pulse of 194 ms, 17.2 J in each resistor, fuse I2t 17.6 A2s (3 A mini fuse melts at 9.4 or more)
+  a 10 W part may take 160 W for 1 s (160 J), a 7 W part 112 J, a 5 W part 80 J, at 10,000 repetitions (Yageo SQP sheet)
+  mean heating of a 48 x 9.5 x 9 mm body, about 8 J/K (2.2 g/cm3, 0.9 J/gK, estimate): 0.8 K per pulse
+  Q2 fails as a short with the battery connected. Worst case of 5 % resistor tolerance and slowest fuse:
+    F9 5 A, 12.0 V: 6.5 A = 130 %, may never open, 39 W in each part for ever
+    F9 5 A, 13.2 V: 7.1 A = 143 %, opens within  310.3 s, 47 W and 14592 J each, limit used: 10 W part 470 %, 7 W 672 %, 5 W 941 %
+    F9 5 A, 14.8 V: 8.0 A = 160 %, opens within   77.0 s, 59 W and  4553 J each, limit used: 10 W part 591 %, 7 W 845 %, 5 W 1182 %
+    F9 5 A, 16.8 V: 8.2 A = 164 %, opens within   55.6 s, 69 W and  3836 J each, limit used: 10 W part 689 %, 7 W 985 %, 5 W 1378 %
+    F9 3 A, 12.0 V: 5.9 A = 195 %, opens within    6.7 s, 35 W and   234 J each, limit used: 10 W part 75 %, 7 W 107 %, 5 W 150 %
+    F9 3 A, 13.2 V: 6.4 A = 215 %, opens within    3.4 s, 43 W and   145 J each, limit used: 10 W part 54 %, 7 W 78 %, 5 W 109 %
+    F9 3 A, 14.8 V: 7.2 A = 241 %, opens within    1.8 s, 53 W and    99 J each, limit used: 10 W part 48 %, 7 W 68 %, 5 W 96 %
+    F9 3 A, 16.8 V: 9.1 A = 302 %, opens within    0.5 s, 76 W and    42 J each, limit used: 10 W part 48 %, 7 W 68 %, 5 W 95 %
+  coasting back EMF at the wheel speed limit: 8.8 V line to line, below the battery, so a passive spin cannot raise the bus
+
+== 9. 5 V and 3.3 V rails ================================================================
+  ESP32 DevKit, radio off                              90 mA typical  160 mA peak
+  ESP32 radio burst (optional Bluetooth build)          0 mA typical  340 mA peak
+  40 mm fan                                           150 mA typical  200 mA peak
+  IMU module, on DevKit 3.3 V                           5 mA typical   10 mA peak
+  CAN transceiver of the master, on DevKit 3.3 V       20 mA typical   70 mA peak
+  Buzzer and status LED                                 5 mA typical   40 mA peak
+  sum on the 5 V rail                                 270 mA typical  820 mA peak, 4.1 W peak
+  battery side at 85 % efficiency and 14.8 V: 107 mA typical
+  each driver board makes its own 3.3 V from the motor bus and feeds its encoder and CAN transceiver (about 25 to 80 mA)
+
+== 10. Runtime with 80 % of the capacity =================================================
+  disarmed, electronics only                             6.0 W   0.4 A    178 min
+  standing and balancing                                17.7 W   1.2 A     60 min
+  slow driving, estimate                                32.7 W   2.2 A     33 min
+  holding the crouch pose with the motors               90.0 W   6.1 A     12 min
+  jump every 5 s, 130 J battery energy each, estimate   43.7 W   3.0 A     24 min
+  usable energy 17.8 Wh. Crouch hold needs 7.4 A in motor B, above the 4 A continuous rating: rest on the stops instead
+
+== 11. Current-sense range, INA240A2 gain 50 at 1.65 V, ESP32 ADC accurate from 0.15 to 2.45 V 
+  leg, stock 10 mohm     500 mV/A, accurate   -3.0 to  +1.6 A, amplifier limit  +2.9 A, needs +-17.3 A = 10.31 V, +-60 mV ADC error = 0.12 A
+  leg, 1 mohm             50 mV/A, accurate  -30.0 to +16.0 A, amplifier limit +29.0 A, needs +-17.3 A = 2.52 V, +-60 mV ADC error = 1.20 A
+  wheel, stock 10 mohm   500 mV/A, accurate   -3.0 to  +1.6 A, amplifier limit  +2.9 A, needs +- 5.5 A = 4.40 V, +-60 mV ADC error = 0.12 A
+  wheel, 5 mohm          250 mV/A, accurate   -6.0 to  +3.2 A, amplifier limit  +5.8 A, needs +- 5.5 A = 3.02 V, +-60 mV ADC error = 0.24 A
+  wheel, 2 mohm          100 mV/A, accurate  -15.0 to  +8.0 A, amplifier limit +14.5 A, needs +- 5.5 A = 2.20 V, +-60 mV ADC error = 0.60 A
+  wheel, 1 mohm           50 mV/A, accurate  -30.0 to +16.0 A, amplifier limit +29.0 A, needs +- 5.5 A = 1.92 V, +-60 mV ADC error = 1.20 A
+
+== 12. Loss in one leg driver at the peak (calculated, not measured) =====================
+  bridge conduction 4.1 W, reverse-polarity FET 1.8 W, switching about 0.6 W, two 1 mohm shunts 0.30 W
+  stalled rotor, one phase carries the full amplitude: 2.7 W split over the two FETs of that phase
+  the stock 10 mohm shunts would dissipate 1.5 W each
+
+== 13. Stop pressed while standing, no balance, no motor torque ==========================
+  shorted phases act as a damper of 43 mN m s/rad at each gearbox output
+  phases shorted : legs fold from stand to the crouch stop in 0.26 s, body speed at the stop 0.97 m/s, like a free fall from 48 mm
+  phases open    : legs fold from stand to the crouch stop in 0.25 s, body speed at the stop 1.03 m/s, like a free fall from 54 mm
+  tipping over: time constant sqrt(h/g) with the mass 0.2 m above the axle = 143 ms, so a 2 degree lean becomes 20 degrees in about 0.43 s
+
+== 14. Encoder magnet, field on the axis of a diametric cylinder =========================
+  6 x 2.5 mm:  141 mT at 0.8 mm, 10 x 2.5 mm:  115 mT (datasheet minimum 30 mT, gap up to 3 mm)
+  6 x 2.5 mm:  119 mT at 1.2 mm, 10 x 2.5 mm:  106 mT (datasheet minimum 30 mT, gap up to 3 mm)
+  6 x 2.5 mm:   81 mT at 2.0 mm, 10 x 2.5 mm:   87 mT (datasheet minimum 30 mT, gap up to 3 mm)
+  6 x 2.5 mm:   50 mT at 3.0 mm, 10 x 2.5 mm:   66 mT (datasheet minimum 30 mT, gap up to 3 mm)

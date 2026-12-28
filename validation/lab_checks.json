@@ -1,0 +1,1476 @@
+{
+ "utc": "2026-12-28T04:36:34.966337+00:00",
+ "note": "No reinforcement learning was run. Every network in this file is untrained.",
+ "device": "cpu",
+ "backend": "ovphysx",
+ "python": "3.12.13",
+ "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+ "versions": {
+  "isaaclab": "28.0.0",
+  "torch": "2.11.0+cu130",
+  "warp-lang": "1.17.0",
+  "rsl-rl-lib": "5.5.1",
+  "gymnasium": "1.3.0",
+  "ovphysx": "0.6.4.72118723",
+  "mujoco": "3.12.0",
+  "onnx": "1.22.0",
+  "numpy": "2.5.1"
+ },
+ "sha256": {
+  "usd/MiniTRON6.usd": "bac9b671a85a4919a99b8a59b9b85e571685168d524914f1e2447c19ac1955fd",
+  "design.json": "932ccf3f06f3cdcf0b2f49812aa6155ecf4d95d4441984a4cc7b455ceabbfba8",
+  "engineering/mass_properties/links.json": "6d3f217cb3338261005fce8cc30f61938475b1f5d9915b3bd2aa56fbd001681e"
+ },
+ "unit_tests": {
+  "passed": true,
+  "ran": 19,
+  "names": [
+   "test_backlash_unloads_then_returns",
+   "test_command_transport_and_resets",
+   "test_current_peak_and_foldback",
+   "test_drag_acts_on_the_shin_angle",
+   "test_motoring_speed_cap_and_braking",
+   "test_nominal_drive_is_design",
+   "test_peak_torque_equals_design_effort",
+   "test_randomization_covers_every_range",
+   "test_rotor_coupling_terms",
+   "test_shin_stop",
+   "test_shin_stop_acts_before_the_limit_is_passed",
+   "test_spring_matches_the_shared_geometry",
+   "test_transmission_map_conserves_power",
+   "test_example_is_serializable",
+   "test_packet_gates",
+   "test_every_pose_is_inside_the_limits",
+   "test_heights_follow_the_design",
+   "test_legal_poses_keep_wheels_off_the_body",
+   "test_stages_cover_all_tasks"
+  ]
+ },
+ "listing": {
+  "passed": true,
+  "output": [
+   "MiniTRON-Balance-v0              8.0 s  32 steps per rollout",
+   "MiniTRON-Roll-v0                10.0 s  32 steps per rollout",
+   "MiniTRON-Turn-v0                10.0 s  32 steps per rollout",
+   "MiniTRON-Height-v0               9.0 s  40 steps per rollout",
+   "MiniTRON-Walk-v0                 9.0 s  48 steps per rollout",
+   "MiniTRON-RoughTerrain-v0        10.0 s  48 steps per rollout",
+   "MiniTRON-Jump-v0                 2.5 s  64 steps per rollout",
+   "MiniTRON-Landing-v0              3.0 s  48 steps per rollout",
+   "MiniTRON-Recovery-v0             5.0 s  48 steps per rollout",
+   "MiniTRON-FrontFlip-v0            3.0 s  80 steps per rollout  [simulation research, not expected on the budget hardware]",
+   "MiniTRON-BackFlip-v0             3.0 s  80 steps per rollout  [simulation research, not expected on the budget hardware]",
+   "",
+   "Curriculum",
+   " 1 balance                     MiniTRON-Balance-v0, level 0 to 1",
+   " 2 height                      MiniTRON-Height-v0, level 0 to 1, start from stage 1",
+   " 3 roll                        MiniTRON-Roll-v0, level 0 to 1, start from stage 1",
+   " 4 turn                        MiniTRON-Turn-v0, level 0 to 1, start from stage 3",
+   " 5 disturbance                 MiniTRON-Balance-v0, level 0.5 to 1, pushes x3, start from stage 1",
+   " 6 rough                       MiniTRON-RoughTerrain-v0, level 0 to 1, start from stage 4",
+   " 7 small jump                  MiniTRON-Jump-v0, level 0 to 0.4, start from stage 2",
+   " 8 landing                     MiniTRON-Landing-v0, level 0 to 1, start from stage 7",
+   " 9 higher jump                 MiniTRON-Jump-v0, level 0.4 to 1, start from stage 8",
+   "10 recovery                    MiniTRON-Recovery-v0, level 0 to 1, start from stage 5",
+   "11 flips, simulation research  MiniTRON-FrontFlip-v0 or MiniTRON-BackFlip-v0, level 0 to 1, start from stage 9",
+   " + optional after stage 4     MiniTRON-Walk-v0",
+   "",
+   "11 registered tasks"
+  ]
+ },
+ "probes": {
+  "command": "python scripts/check_env.py --device cpu --backend ovphysx --probe --num_envs 4",
+  "passed": true,
+  "wall_s": 47.0,
+  "result": {
+   "task": "Balance",
+   "envs": 4,
+   "device": "cpu",
+   "nominal": true,
+   "identity": {
+    "passed": true,
+    "result": {
+     "joints": [
+      "left_hip_joint",
+      "left_knee_joint",
+      "left_wheel_joint",
+      "right_hip_joint",
+      "right_knee_joint",
+      "right_wheel_joint"
+     ],
+     "bodies": [
+      "base_link",
+      "left_thigh",
+      "left_shank",
+      "left_wheel",
+      "right_thigh",
+      "right_shank",
+      "right_wheel"
+     ],
+     "mass_kg": {
+      "base_link": 2.221740484237671,
+      "left_thigh": 0.21810713410377502,
+      "left_shank": 0.3071770668029785,
+      "left_wheel": 0.17394354939460754,
+      "right_thigh": 0.21810713410377502,
+      "right_shank": 0.3071770668029785,
+      "right_wheel": 0.17394354939460754
+     },
+     "total_kg": 3.6201961040496826,
+     "cad_total_kg": 3.620195904548823,
+     "armature": {
+      "left_hip_joint": 0.0013310000067576766,
+      "left_knee_joint": 0.0006655000033788383,
+      "left_wheel_joint": 0.0006655000033788383,
+      "right_hip_joint": 0.0013310000067576766,
+      "right_knee_joint": 0.0006655000033788383,
+      "right_wheel_joint": 0.0006655000033788383
+     },
+     "max_error": {
+      "mass_kg": 9.843211801197072e-08,
+      "com_m": 1.1082094270031817e-09,
+      "principal_inertia_relative": 5.153198467944264e-07,
+      "armature_kg_m2": 6.757676666510615e-12,
+      "effort_limit_Nm": 1.1711120606605618e-07,
+      "speed_limit_rad_s": 0.0,
+      "position_limit_rad": 9.05990600319484e-08
+     }
+    }
+   },
+   "torque_passthrough": {
+    "passed": true,
+    "result": {
+     "speed_ratio_at_3x_against_half_effort": 6.00000022131611,
+     "expected": 6.0
+    }
+   },
+   "pulses": {
+    "passed": true,
+    "result": {
+     "left_motor_A": {
+      "+": {
+       "motor_rad_s": 3.1317262649536133,
+       "joint_rad_s": {
+        "left_hip": 3.1317262649536133,
+        "left_knee": -2.263979911804199,
+        "left_wheel": 0.0014660591259598732,
+        "right_hip": 1.690201759338379,
+        "right_knee": -0.538658618927002,
+        "right_wheel": 0.0006500277668237686
+       }
+      },
+      "-": {
+       "motor_rad_s": -3.1527445316314697,
+       "joint_rad_s": {
+        "left_hip": -3.1527445316314697,
+        "left_knee": 2.3324694633483887,
+        "left_wheel": -0.0017106221057474613,
+        "right_hip": -1.6898877620697021,
+        "right_knee": 0.5454239845275879,
+        "right_wheel": -0.000684595201164484
+       }
+      }
+     },
+     "left_motor_B": {
+      "+": {
+       "motor_rad_s": 2.6605098247528076,
+       "joint_rad_s": {
+        "left_hip": 0.8602344989776611,
+        "left_knee": 1.8002753257751465,
+        "left_wheel": -0.003193922806531191,
+        "right_hip": 1.1759133338928223,
+        "right_knee": -0.10184144973754883,
+        "right_wheel": 0.00011927774176001549
+       }
+      },
+      "-": {
+       "motor_rad_s": -2.4151113033294678,
+       "joint_rad_s": {
+        "left_hip": -0.8065931797027588,
+        "left_knee": -1.608518123626709,
+        "left_wheel": 0.0026311285328119993,
+        "right_hip": -1.0731923580169678,
+        "right_knee": 0.09953784942626953,
+        "right_wheel": -0.00012453924864530563
+       }
+      }
+     },
+     "left_motor_C": {
+      "+": {
+       "motor_rad_s": 4.625098705291748,
+       "joint_rad_s": {
+        "left_hip": 0.0017642974853515625,
+        "left_knee": -0.006453990936279297,
+        "left_wheel": 4.625098705291748,
+        "right_hip": 0.0007479190826416016,
+        "right_knee": -0.0006976127624511719,
+        "right_wheel": 5.760230123996735e-07
+       }
+      },
+      "-": {
+       "motor_rad_s": -4.684054851531982,
+       "joint_rad_s": {
+        "left_hip": -0.0017876625061035156,
+        "left_knee": 0.00650787353515625,
+        "left_wheel": -4.684054851531982,
+        "right_hip": -0.0007612705230712891,
+        "right_knee": 0.0007047653198242188,
+        "right_wheel": -5.867332220077515e-07
+       }
+      }
+     },
+     "right_motor_A": {
+      "+": {
+       "motor_rad_s": 3.1343183517456055,
+       "joint_rad_s": {
+        "left_hip": 1.690211296081543,
+        "left_knee": -0.5378155708312988,
+        "left_wheel": 0.0006516003049910069,
+        "right_hip": 3.1343183517456055,
+        "right_knee": -2.264806032180786,
+        "right_wheel": 0.001465972512960434
+       }
+      },
+      "-": {
+       "motor_rad_s": -3.1553242206573486,
+       "joint_rad_s": {
+        "left_hip": -1.6899335384368896,
+        "left_knee": 0.544588565826416,
+        "left_wheel": -0.0006860489957034588,
+        "right_hip": -3.1553242206573486,
+        "right_knee": 2.3333840370178223,
+        "right_wheel": -0.0017109629698097706
+       }
+      }
+     },
+     "right_motor_B": {
+      "+": {
+       "motor_rad_s": 2.6610562801361084,
+       "joint_rad_s": {
+        "left_hip": 1.1751124858856201,
+        "left_knee": -0.10100460052490234,
+        "left_wheel": 0.00012038974091410637,
+        "right_hip": 0.8620612621307373,
+        "right_knee": 1.798995018005371,
+        "right_wheel": -0.0031935633160173893
+       }
+      },
+      "-": {
+       "motor_rad_s": -2.415151834487915,
+       "joint_rad_s": {
+        "left_hip": -1.072282075881958,
+        "left_knee": 0.09874439239501953,
+        "left_wheel": -0.00012533413246273994,
+        "right_hip": -0.8080737590789795,
+        "right_knee": -1.6070780754089355,
+        "right_wheel": 0.00263051874935627
+       }
+      }
+     },
+     "right_motor_C": {
+      "+": {
+       "motor_rad_s": 4.625102519989014,
+       "joint_rad_s": {
+        "left_hip": 0.0007476806640625,
+        "left_knee": -0.0007009506225585938,
+        "left_wheel": 5.797483026981354e-07,
+        "right_hip": 0.00176239013671875,
+        "right_knee": -0.006451129913330078,
+        "right_wheel": 4.625102519989014
+       }
+      },
+      "-": {
+       "motor_rad_s": -4.684051513671875,
+       "joint_rad_s": {
+        "left_hip": -0.0007600784301757812,
+        "left_knee": 0.0007028579711914062,
+        "left_wheel": -5.867332220077515e-07,
+        "right_hip": -0.0017898082733154297,
+        "right_knee": 0.006518840789794922,
+        "right_wheel": -4.684051513671875
+       }
+      }
+     }
+    }
+   },
+   "forward_roll": {
+    "passed": true,
+    "result": {
+     "wheel_axle_vx_m_s": 0.4087361991405487
+    }
+   },
+   "spring": {
+    "passed": true,
+    "result": {
+     "with_spring_knee_change_rad": 0.41454315185546875,
+     "without_spring_knee_change_rad": 0.0,
+     "torque_applied_Nm": 0.866237223148346,
+     "torque_expected_Nm": 0.8662371653236259
+    }
+   },
+   "linkage": {
+    "passed": true,
+    "result": {
+     "reference": "closed-loop MuJoCo linkage",
+     "duration_s": 0.2,
+     "leg_travel_rad": 1.325741573702072,
+     "coupled": {
+      "max_diff_rad": 0.03788120383617988,
+      "percent_of_travel": 2.857359578035889
+     },
+     "without_coupling": {
+      "max_diff_rad": 0.3250846140763435,
+      "percent_of_travel": 24.52096400421085
+     }
+    }
+   },
+   "drops": {
+    "passed": true,
+    "result": [
+     {
+      "drop_m": 0.0,
+      "peak_wheel_force_N": 39.62328338623047,
+      "peak_body_weights_10ms": 1.1099884510040283,
+      "other_body_force_N": 0.0,
+      "steps_with_both_wheels": 140,
+      "wheel_penetration_m": 2.980232238769531e-07,
+      "max_knee_flexion_rad": 1.2722065448760986,
+      "final_lean_rad": 0.024865658953785896
+     },
+     {
+      "drop_m": 0.05,
+      "peak_wheel_force_N": 498.8359680175781,
+      "peak_body_weights_10ms": 3.5115325450897217,
+      "other_body_force_N": 0.0,
+      "steps_with_both_wheels": 99,
+      "wheel_penetration_m": 1.862645149230957e-07,
+      "max_knee_flexion_rad": 1.6092448234558105,
+      "final_lean_rad": 0.014737971127033234
+     },
+     {
+      "drop_m": 0.1,
+      "peak_wheel_force_N": 739.0200805664062,
+      "peak_body_weights_10ms": 5.202297210693359,
+      "other_body_force_N": 0.0,
+      "steps_with_both_wheels": 82,
+      "wheel_penetration_m": 4.842877388000488e-07,
+      "max_knee_flexion_rad": 1.9595271348953247,
+      "final_lean_rad": 0.19366572797298431
+     },
+     {
+      "drop_m": 0.15,
+      "peak_wheel_force_N": 901.656494140625,
+      "peak_body_weights_10ms": 7.084667682647705,
+      "other_body_force_N": 0.0,
+      "steps_with_both_wheels": 65,
+      "wheel_penetration_m": 0.0,
+      "max_knee_flexion_rad": 2.2022814750671387,
+      "final_lean_rad": 0.1670619249343872
+     }
+    ]
+   },
+   "tyre": {
+    "passed": true,
+    "result": {
+     "dynamic_mu_measured": 0.7278159260749817,
+     "dynamic_mu_design": 0.7280000000000001
+    }
+   },
+   "inversion": {
+    "passed": true,
+    "result": {
+     "FrontFlip": "kept",
+     "BackFlip": "kept",
+     "Balance": "terminated",
+     "FrontFlip on its back": "terminated"
+    }
+   },
+   "lean_recovery": {
+    "passed": true,
+    "result": {
+     "0.2": {
+      "back": true,
+      "forward": true
+     },
+     "0.4": {
+      "back": true,
+      "forward": true
+     },
+     "0.5": {
+      "back": true,
+      "forward": true
+     },
+     "0.6": {
+      "back": false,
+      "forward": false
+     },
+     "0.7": {
+      "back": false,
+      "forward": false
+     },
+     "0.8": {
+      "back": false,
+      "forward": false
+     }
+    }
+   },
+   "scripted_jump": {
+    "passed": true,
+    "result": {
+     "launched": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "landed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "air_time": [
+      0.18000000715255737,
+      0.18000000715255737,
+      0.18000000715255737,
+      0.1900000125169754
+     ],
+     "peak": [
+      0.03447660803794861,
+      0.03438970446586609,
+      0.03400316834449768,
+      0.035037487745285034
+     ],
+     "impact": [
+      2.102872848510742,
+      4.097739219665527,
+      4.069944858551025,
+      2.172327756881714
+     ],
+     "still_upright_at_1_6_s": 0,
+     "reward_by_phase": [
+      0.8996974229812622,
+      0.18272873759269714,
+      0.2456093728542328
+     ]
+    }
+   }
+  }
+ },
+ "tasks": {
+  "Balance": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Balance-v0 --num_envs 64 --steps 200 --probe_onnx",
+   "passed": true,
+   "wall_s": 30.7,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0011801719665527344,
+      "knee": 0.0017352104187011719,
+      "shin": 0.0854787826538086
+     },
+     "falls": 233,
+     "gyro_peak_rad_s": 17.658771514892578,
+     "joint_speed_peak_rad_s": 46.611690521240234,
+     "mean_reward_per_tick": -0.005414627033751458,
+     "min_axle_minus_radius_m": -0.005381543189287186,
+     "peak_contact_N": [
+      586.4995727539062,
+      698.3408813476562
+     ],
+     "shin_beyond_limit_p999_rad": 0.056155286729335785,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Balance-v0",
+    "untrained_onnx_max_error": 2.384185791015625e-07,
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.00010311603546142578,
+      "knee": 0.0011029243469238281,
+      "shin": 0.03441166877746582
+     },
+     "falls": 165,
+     "gyro_peak_rad_s": 12.108318328857422,
+     "joint_speed_peak_rad_s": 20.647226333618164,
+     "mean_reward_per_tick": 0.0021063522025360727,
+     "min_axle_minus_radius_m": -1.0013580322265625e-05,
+     "peak_contact_N": [
+      364.8236389160156,
+      684.2675170898438
+     ],
+     "shin_beyond_limit_p999_rad": 0.029893886297941208,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Roll": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Roll-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 24.7,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0006672143936157227,
+      "knee": 0.0020623207092285156,
+      "shin": 0.08552229404449463
+     },
+     "falls": 232,
+     "gyro_peak_rad_s": 19.237180709838867,
+     "joint_speed_peak_rad_s": 43.691673278808594,
+     "mean_reward_per_tick": -0.0049607170547824354,
+     "min_axle_minus_radius_m": -0.007875956594944,
+     "peak_contact_N": [
+      771.39990234375,
+      726.1918334960938
+     ],
+     "shin_beyond_limit_p999_rad": 0.05662781000137329,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Roll-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.0001836717128753662,
+      "knee": 0.0007266998291015625,
+      "shin": 0.034043192863464355
+     },
+     "falls": 166,
+     "gyro_peak_rad_s": 12.682827949523926,
+     "joint_speed_peak_rad_s": 18.656614303588867,
+     "mean_reward_per_tick": 0.0034789867023937403,
+     "min_axle_minus_radius_m": -1.952052116394043e-06,
+     "peak_contact_N": [
+      719.5023803710938,
+      546.0900268554688
+     ],
+     "shin_beyond_limit_p999_rad": 0.02925666607916355,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Turn": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Turn-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 24.7,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0004705190658569336,
+      "knee": 0.0018324851989746094,
+      "shin": 0.07216453552246094
+     },
+     "falls": 225,
+     "gyro_peak_rad_s": 18.39595603942871,
+     "joint_speed_peak_rad_s": 48.775814056396484,
+     "mean_reward_per_tick": -0.005014725599321537,
+     "min_axle_minus_radius_m": -0.005331013351678848,
+     "peak_contact_N": [
+      826.4484252929688,
+      756.7919921875
+     ],
+     "shin_beyond_limit_p999_rad": 0.054951079189777374,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Turn-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.00016567111015319824,
+      "knee": 0.0011868476867675781,
+      "shin": 0.03539276123046875
+     },
+     "falls": 167,
+     "gyro_peak_rad_s": 12.385560035705566,
+     "joint_speed_peak_rad_s": 19.302270889282227,
+     "mean_reward_per_tick": 0.003747636029147543,
+     "min_axle_minus_radius_m": -3.285706043243408e-06,
+     "peak_contact_N": [
+      326.94805908203125,
+      382.1642150878906
+     ],
+     "shin_beyond_limit_p999_rad": 0.02925540693104267,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Height": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Height-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 26.4,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0006672143936157227,
+      "knee": 0.0020623207092285156,
+      "shin": 0.08552229404449463
+     },
+     "falls": 232,
+     "gyro_peak_rad_s": 19.237180709838867,
+     "joint_speed_peak_rad_s": 43.691673278808594,
+     "mean_reward_per_tick": 0.0022460853608208707,
+     "min_axle_minus_radius_m": -0.007875956594944,
+     "peak_contact_N": [
+      771.39990234375,
+      726.1918334960938
+     ],
+     "shin_beyond_limit_p999_rad": 0.05662781000137329,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Height-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.0001836717128753662,
+      "knee": 0.0007266998291015625,
+      "shin": 0.034043192863464355
+     },
+     "falls": 166,
+     "gyro_peak_rad_s": 12.682827949523926,
+     "joint_speed_peak_rad_s": 18.656614303588867,
+     "mean_reward_per_tick": 0.01054670607438311,
+     "min_axle_minus_radius_m": -1.952052116394043e-06,
+     "peak_contact_N": [
+      719.5023803710938,
+      546.0900268554688
+     ],
+     "shin_beyond_limit_p999_rad": 0.02925666607916355,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Walk": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Walk-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 25.8,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.000635981559753418,
+      "knee": 0.0015592575073242188,
+      "shin": 0.08094620704650879
+     },
+     "falls": 231,
+     "gyro_peak_rad_s": 18.024303436279297,
+     "joint_speed_peak_rad_s": 42.64493179321289,
+     "mean_reward_per_tick": -0.0041142672643763945,
+     "min_axle_minus_radius_m": -0.005237147212028503,
+     "peak_contact_N": [
+      933.9290771484375,
+      487.9807434082031
+     ],
+     "shin_beyond_limit_p999_rad": 0.05859488248825073,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Walk-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.0001468062400817871,
+      "knee": 0.0015311241149902344,
+      "shin": 0.035259366035461426
+     },
+     "falls": 169,
+     "gyro_peak_rad_s": 12.140325546264648,
+     "joint_speed_peak_rad_s": 18.12261962890625,
+     "mean_reward_per_tick": 0.0033606541468179786,
+     "min_axle_minus_radius_m": -2.212822437286377e-06,
+     "peak_contact_N": [
+      362.92022705078125,
+      539.6846923828125
+     ],
+     "shin_beyond_limit_p999_rad": 0.030686698853969574,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "RoughTerrain": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-RoughTerrain-v0 --num_envs 64 --steps 200 --level 1",
+   "passed": true,
+   "wall_s": 34.4,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 1.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0007247775793075562,
+      "knee": 0.0015366077423095703,
+      "shin": 0.09416735172271729
+     },
+     "falls": 239,
+     "gyro_peak_rad_s": 18.736738204956055,
+     "joint_speed_peak_rad_s": 46.79630661010742,
+     "mean_reward_per_tick": -0.01028582220140379,
+     "min_axle_minus_radius_m": -0.02466413751244545,
+     "peak_contact_N": [
+      698.5738525390625,
+      832.8849487304688
+     ],
+     "shin_beyond_limit_p999_rad": 0.05625113472342491,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-RoughTerrain-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.0002471059560775757,
+      "knee": 0.0017409324645996094,
+      "shin": 0.043969154357910156
+     },
+     "falls": 199,
+     "gyro_peak_rad_s": 12.203572273254395,
+     "joint_speed_peak_rad_s": 33.646690368652344,
+     "mean_reward_per_tick": -0.007275511156767607,
+     "min_axle_minus_radius_m": -0.02513677254319191,
+     "peak_contact_N": [
+      647.412841796875,
+      698.7982788085938
+     ],
+     "shin_beyond_limit_p999_rad": 0.038091450929641724,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Jump": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Jump-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 20.0,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0007424354553222656,
+      "knee": 0.0024652481079101562,
+      "shin": 0.08814752101898193
+     },
+     "falls": 216,
+     "gyro_peak_rad_s": 17.940853118896484,
+     "joint_speed_peak_rad_s": 47.073036193847656,
+     "mean_reward_per_tick": -0.009857188367459458,
+     "min_axle_minus_radius_m": -0.00870891660451889,
+     "peak_contact_N": [
+      605.8392944335938,
+      757.04052734375
+     ],
+     "shin_beyond_limit_p999_rad": 0.055277615785598755,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Jump-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 9.705126285552979e-05,
+      "knee": 0.0012159347534179688,
+      "shin": 0.035146236419677734
+     },
+     "falls": 165,
+     "gyro_peak_rad_s": 14.090746879577637,
+     "joint_speed_peak_rad_s": 23.88399887084961,
+     "mean_reward_per_tick": -0.007026191125769401,
+     "min_axle_minus_radius_m": -6.6086649894714355e-06,
+     "peak_contact_N": [
+      597.3123779296875,
+      524.7817993164062
+     ],
+     "shin_beyond_limit_p999_rad": 0.029319606721401215,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Landing": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Landing-v0 --num_envs 64 --steps 200 --level 1",
+   "passed": true,
+   "wall_s": 19.3,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 1.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.00046122074127197266,
+      "knee": 0.0035762786865234375,
+      "shin": 0.1093062162399292
+     },
+     "falls": 254,
+     "gyro_peak_rad_s": 19.783327102661133,
+     "joint_speed_peak_rad_s": 80.51878356933594,
+     "mean_reward_per_tick": 0.0015382770325959427,
+     "min_axle_minus_radius_m": -0.013430267572402954,
+     "peak_contact_N": [
+      1348.0869140625,
+      1193.73193359375
+     ],
+     "shin_beyond_limit_p999_rad": 0.08181673288345337,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 1,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Landing-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.00015103816986083984,
+      "knee": 0.003961801528930664,
+      "shin": 0.05689072608947754
+     },
+     "falls": 261,
+     "gyro_peak_rad_s": 13.406782150268555,
+     "joint_speed_peak_rad_s": 33.12102127075195,
+     "mean_reward_per_tick": 0.003339754854387138,
+     "min_axle_minus_radius_m": -0.01217702031135559,
+     "peak_contact_N": [
+      1150.0477294921875,
+      1313.42578125
+     ],
+     "shin_beyond_limit_p999_rad": 0.04165923222899437,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "Recovery": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-Recovery-v0 --num_envs 64 --steps 200 --level 1",
+   "passed": true,
+   "wall_s": 19.0,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 1.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0001796036958694458,
+      "knee": 0.00017020106315612793,
+      "shin": 0.061009883880615234
+     },
+     "falls": 451,
+     "gyro_peak_rad_s": 21.09251594543457,
+     "joint_speed_peak_rad_s": 54.01740264892578,
+     "mean_reward_per_tick": -0.02068493610539008,
+     "min_axle_minus_radius_m": -2.177804708480835e-05,
+     "peak_contact_N": [
+      222.07069396972656,
+      259.2154541015625
+     ],
+     "shin_beyond_limit_p999_rad": 0.03798133507370949,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": false,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-Recovery-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 0.00029249489307403564,
+      "knee": 2.6524066925048828e-05,
+      "shin": 0.02880096435546875
+     },
+     "falls": 500,
+     "gyro_peak_rad_s": 12.71517276763916,
+     "joint_speed_peak_rad_s": 22.513784408569336,
+     "mean_reward_per_tick": -0.021806393612914688,
+     "min_axle_minus_radius_m": -8.068978786468506e-06,
+     "peak_contact_N": [
+      96.87913513183594,
+      75.78224182128906
+     ],
+     "shin_beyond_limit_p999_rad": 0.020256496965885162,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "FrontFlip": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-FrontFlip-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 17.4,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0015780925750732422,
+      "knee": 0.002166748046875,
+      "shin": 0.08765637874603271
+     },
+     "falls": 205,
+     "gyro_peak_rad_s": 22.77361488342285,
+     "joint_speed_peak_rad_s": 57.66212463378906,
+     "mean_reward_per_tick": -0.008568139377384796,
+     "min_axle_minus_radius_m": -0.007388997822999954,
+     "peak_contact_N": [
+      563.3709106445312,
+      686.5996704101562
+     ],
+     "shin_beyond_limit_p999_rad": 0.05567682161927223,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": true,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-FrontFlip-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 5.8278441429138184e-05,
+      "knee": 0.0018181800842285156,
+      "shin": 0.03348267078399658
+     },
+     "falls": 159,
+     "gyro_peak_rad_s": 14.901837348937988,
+     "joint_speed_peak_rad_s": 21.219993591308594,
+     "mean_reward_per_tick": -0.007005162940840819,
+     "min_axle_minus_radius_m": -5.37186861038208e-06,
+     "peak_contact_N": [
+      658.4734497070312,
+      411.72198486328125
+     ],
+     "shin_beyond_limit_p999_rad": 0.02894170582294464,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  },
+  "BackFlip": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --task MiniTRON-BackFlip-v0 --num_envs 64 --steps 200",
+   "passed": true,
+   "wall_s": 17.5,
+   "result": {
+    "actions": 6,
+    "backend": "ovphysx",
+    "critic": 42,
+    "device": "cpu",
+    "envs": 64,
+    "level": 0.0,
+    "policy": 29,
+    "radius": 0.06372308287753262,
+    "random": {
+     "beyond_limit_rad": {
+      "hip": 0.0015780925750732422,
+      "knee": 0.002166748046875,
+      "shin": 0.08765637874603271
+     },
+     "falls": 205,
+     "gyro_peak_rad_s": 22.77361488342285,
+     "joint_speed_peak_rad_s": 57.66212463378906,
+     "mean_reward_per_tick": -0.007403414344516932,
+     "min_axle_minus_radius_m": -0.007388997822999954,
+     "peak_contact_N": [
+      563.3709106445312,
+      686.5996704101562
+     ],
+     "shin_beyond_limit_p999_rad": 0.05567682161927223,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    },
+    "research_only": true,
+    "seed": 42,
+    "steps_per_regime": 200,
+    "task": "MiniTRON-BackFlip-v0",
+    "zero": {
+     "beyond_limit_rad": {
+      "hip": 5.8278441429138184e-05,
+      "knee": 0.0018181800842285156,
+      "shin": 0.03348267078399658
+     },
+     "falls": 159,
+     "gyro_peak_rad_s": 14.901837348937988,
+     "joint_speed_peak_rad_s": 21.219993591308594,
+     "mean_reward_per_tick": -0.003965506642780383,
+     "min_axle_minus_radius_m": -5.37186861038208e-06,
+     "peak_contact_N": [
+      658.4734497070312,
+      411.72198486328125
+     ],
+     "shin_beyond_limit_p999_rad": 0.02894170582294464,
+     "timeouts": 0,
+     "wheel_overspeed_samples": 0,
+     "wheel_samples": 25600
+    }
+   }
+  }
+ },
+ "balance_controller": {
+  "nominal": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --balance 20 --nominal --num_envs 8",
+   "passed": true,
+   "wall_s": 41.0,
+   "result": {
+    "learned": false,
+    "controller": {
+     "gain": [
+      -0.31933371681812694,
+      -2.7045850153877824,
+      -0.42027298670615004,
+      -0.36861200996068083
+     ],
+     "pendulum_m": 0.22428388020222512,
+     "slowest_pole": 0.988217633087001
+    },
+    "target_s": 20.0,
+    "robots": 8,
+    "still_standing": 8,
+    "seconds_upright": [
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "max_lean_rad": 0.04065703600645065,
+    "max_drift_m": 0.11652994155883789,
+    "other_body_force_N": 0.0,
+    "max_bus_sag_V": 0.06287860870361328,
+    "pushes_per_robot": 0.0,
+    "peak_current_A": {
+     "left_motor_A": 1.2327182292938232,
+     "left_motor_B": 2.859309196472168,
+     "left_motor_C": 0.8157680630683899,
+     "right_motor_A": 1.2320996522903442,
+     "right_motor_B": 2.86305570602417,
+     "right_motor_C": 0.815970242023468
+    },
+    "rms_current_A": {
+     "left_motor_A": 0.3133658170700073,
+     "left_motor_B": 2.7656116485595703,
+     "left_motor_C": 0.253449946641922,
+     "right_motor_A": 0.3119449317455292,
+     "right_motor_B": 2.7682199478149414,
+     "right_motor_C": 0.2535458505153656
+    },
+    "final_hip_height_m": [
+     0.3149864077568054,
+     0.31485220789909363,
+     0.3149801194667816,
+     0.3149062395095825,
+     0.31473472714424133,
+     0.31465157866477966,
+     0.31467702984809875,
+     0.3146677613258362
+    ],
+    "nominal": true,
+    "level": 0.0,
+    "push_scale": 1.0,
+    "action_delay_s": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "randomized, level 1 pushes": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --balance 20 --level 1 --num_envs 16",
+   "passed": true,
+   "wall_s": 43.9,
+   "result": {
+    "learned": false,
+    "controller": {
+     "gain": [
+      -0.31933371681812694,
+      -2.7045850153877824,
+      -0.42027298670615004,
+      -0.36861200996068083
+     ],
+     "pendulum_m": 0.22428388020222512,
+     "slowest_pole": 0.988217633087001
+    },
+    "target_s": 20.0,
+    "robots": 16,
+    "still_standing": 16,
+    "seconds_upright": [
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "max_lean_rad": 0.06497694551944733,
+    "max_drift_m": 0.26976436376571655,
+    "other_body_force_N": 0.0,
+    "max_bus_sag_V": 0.15128231048583984,
+    "pushes_per_robot": 7.0,
+    "peak_current_A": {
+     "left_motor_A": 1.9672263860702515,
+     "left_motor_B": 4.330272674560547,
+     "left_motor_C": 3.519509792327881,
+     "right_motor_A": 1.8017882108688354,
+     "right_motor_B": 3.760477066040039,
+     "right_motor_C": 3.6680004596710205
+    },
+    "rms_current_A": {
+     "left_motor_A": 0.5340504050254822,
+     "left_motor_B": 2.82637357711792,
+     "left_motor_C": 0.2978839576244354,
+     "right_motor_A": 0.7036290764808655,
+     "right_motor_B": 2.689152717590332,
+     "right_motor_C": 0.2983759939670563
+    },
+    "final_hip_height_m": [
+     0.31969529390335083,
+     0.3179519772529602,
+     0.31451350450515747,
+     0.31145501136779785,
+     0.3134351074695587,
+     0.31463438272476196,
+     0.3180394172668457,
+     0.3108736276626587,
+     0.32106921076774597,
+     0.3131064772605896,
+     0.31209826469421387,
+     0.309600293636322,
+     0.3166845142841339,
+     0.3184589743614197,
+     0.3150132894515991,
+     0.3191800117492676
+    ],
+    "nominal": false,
+    "level": 1.0,
+    "push_scale": 1.0,
+    "action_delay_s": [
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.009999999776482582,
+     0.0,
+     0.0,
+     0.0,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582
+    ]
+   }
+  },
+  "randomized, stage 5 pushes": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --balance 20 --stage 5 --level 1 --num_envs 16",
+   "passed": true,
+   "wall_s": 41.5,
+   "result": {
+    "learned": false,
+    "controller": {
+     "gain": [
+      -0.31933371681812694,
+      -2.7045850153877824,
+      -0.42027298670615004,
+      -0.36861200996068083
+     ],
+     "pendulum_m": 0.22428388020222512,
+     "slowest_pole": 0.988217633087001
+    },
+    "target_s": 20.0,
+    "robots": 16,
+    "still_standing": 16,
+    "seconds_upright": [
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "max_lean_rad": 0.128397136926651,
+    "max_drift_m": 0.3607063591480255,
+    "other_body_force_N": 0.0,
+    "max_bus_sag_V": 0.15873432159423828,
+    "pushes_per_robot": 7.0,
+    "peak_current_A": {
+     "left_motor_A": 1.9672263860702515,
+     "left_motor_B": 4.621134281158447,
+     "left_motor_C": 3.519509792327881,
+     "right_motor_A": 1.9698141813278198,
+     "right_motor_B": 3.9993982315063477,
+     "right_motor_C": 3.6680004596710205
+    },
+    "rms_current_A": {
+     "left_motor_A": 0.5377907156944275,
+     "left_motor_B": 2.8372554779052734,
+     "left_motor_C": 0.37893053889274597,
+     "right_motor_A": 0.7113940715789795,
+     "right_motor_B": 2.6931121349334717,
+     "right_motor_C": 0.37899380922317505
+    },
+    "final_hip_height_m": [
+     0.31962716579437256,
+     0.3177868723869324,
+     0.31315457820892334,
+     0.31141456961631775,
+     0.31359776854515076,
+     0.31505751609802246,
+     0.3179445266723633,
+     0.3108687996864319,
+     0.32082027196884155,
+     0.3130820095539093,
+     0.31211626529693604,
+     0.30961307883262634,
+     0.31675586104393005,
+     0.31844228506088257,
+     0.311915785074234,
+     0.31956061720848083
+    ],
+    "nominal": false,
+    "level": 1.0,
+    "push_scale": 3.0,
+    "action_delay_s": [
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.009999999776482582,
+     0.0,
+     0.0,
+     0.0,
+     0.009999999776482582,
+     0.009999999776482582,
+     0.009999999776482582
+    ]
+   }
+  },
+  "randomized, level 1 pushes, 20 ms action delay": {
+   "command": "python scripts/check_env.py --device cpu --backend ovphysx --balance 20 --level 1 --num_envs 16 --action_delay 2",
+   "passed": true,
+   "wall_s": 41.3,
+   "result": {
+    "learned": false,
+    "controller": {
+     "gain": [
+      -0.31933371681812694,
+      -2.7045850153877824,
+      -0.42027298670615004,
+      -0.36861200996068083
+     ],
+     "pendulum_m": 0.22428388020222512,
+     "slowest_pole": 0.988217633087001
+    },
+    "target_s": 20.0,
+    "robots": 16,
+    "still_standing": 4,
+    "seconds_upright": [
+     0.949999988079071,
+     0.9599999785423279,
+     20.0,
+     0.7400000095367432,
+     20.0,
+     1.2300000190734863,
+     0.800000011920929,
+     1.0199999809265137,
+     0.8600000143051147,
+     20.0,
+     0.9599999785423279,
+     0.7900000214576721,
+     20.0,
+     0.6499999761581421,
+     0.9800000190734863,
+     0.7599999904632568
+    ],
+    "max_lean_rad": 0.7270499467849731,
+    "max_drift_m": 0.24113234877586365,
+    "other_body_force_N": 0.0,
+    "max_bus_sag_V": 5.122610092163086,
+    "pushes_per_robot": 7.0,
+    "peak_current_A": {
+     "left_motor_A": 14.999964714050293,
+     "left_motor_B": 14.999971389770508,
+     "left_motor_C": 4.760000228881836,
+     "right_motor_A": 14.999634742736816,
+     "right_motor_B": 14.999951362609863,
+     "right_motor_C": 4.760000228881836
+    },
+    "rms_current_A": {
+     "left_motor_A": 1.7916409969329834,
+     "left_motor_B": 3.3718831539154053,
+     "left_motor_C": 0.8801977038383484,
+     "right_motor_A": 1.8975763320922852,
+     "right_motor_B": 3.1774487495422363,
+     "right_motor_C": 0.8748555183410645
+    },
+    "final_hip_height_m": [
+     0.3150688409805298,
+     0.31403854489326477,
+     0.3127536177635193,
+     0.3164999485015869
+    ],
+    "nominal": false,
+    "level": 1.0,
+    "push_scale": 1.0,
+    "action_delay_s": [
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164,
+     0.019999999552965164
+    ]
+   }
+  }
+ },
+ "sources_unchanged_during_run": true,
+ "passed": true
+}

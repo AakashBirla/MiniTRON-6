@@ -1,0 +1,86 @@
+{
+ "sine, base fixed": {
+  "duration_s": 0.2,
+  "joint_travel_rad": 1.2264000021035666,
+  "loop_closure_error_mm": 0.1706766355378709,
+  "exact": {
+   "max_diff_rad": 0.013124247902083434,
+   "percent_of_travel": 1.0701441519546837
+  },
+  "lab": {
+   "max_diff_rad": 0.01851079021633648,
+   "percent_of_travel": 1.5093599302500071
+  },
+  "lab_no_coupling": {
+   "max_diff_rad": 0.2303116904714565,
+   "percent_of_travel": 18.779492015363452
+  },
+  "naive": {
+   "max_diff_rad": 0.23704726594707076,
+   "percent_of_travel": 19.32870723585115
+  }
+ },
+ "motor A pulse, base fixed": {
+  "duration_s": 0.1,
+  "joint_travel_rad": 1.1430374179426785,
+  "loop_closure_error_mm": 0.06578710780362501,
+  "exact": {
+   "max_diff_rad": 0.009520083750356595,
+   "percent_of_travel": 0.8328759497210101
+  },
+  "lab": {
+   "max_diff_rad": 0.013580753837835689,
+   "percent_of_travel": 1.188128544582496
+  },
+  "lab_no_coupling": {
+   "max_diff_rad": 0.20736919091678466,
+   "percent_of_travel": 18.141942482514942
+  },
+  "naive": {
+   "max_diff_rad": 0.23305776340784726,
+   "percent_of_travel": 20.389338069730165
+  }
+ },
+ "motor B pulse, base fixed": {
+  "duration_s": 0.1,
+  "joint_travel_rad": 1.1794517811652752,
+  "loop_closure_error_mm": 0.11353929295928207,
+  "exact": {
+   "max_diff_rad": 0.010301914986916252,
+   "percent_of_travel": 0.873449440784952
+  },
+  "lab": {
+   "max_diff_rad": 0.009200430630379473,
+   "percent_of_travel": 0.7800599208294576
+  },
+  "lab_no_coupling": {
+   "max_diff_rad": 0.23291468484583328,
+   "percent_of_travel": 19.747707245455864
+  },
+  "naive": {
+   "max_diff_rad": 0.25051019423177134,
+   "percent_of_travel": 21.23954520499958
+  }
+ },
+ "antisymmetric, free fall": {
+  "duration_s": 0.16,
+  "joint_travel_rad": 1.19718752838755,
+  "loop_closure_error_mm": 0.10386087861546496,
+  "exact": {
+   "max_diff_rad": 0.006717284455293723,
+   "percent_of_travel": 0.561088743076116
+  },
+  "lab": {
+   "max_diff_rad": 0.013604607460110663,
+   "percent_of_travel": 1.1363806536169176
+  },
+  "lab_no_coupling": {
+   "max_diff_rad": 0.3486813557682581,
+   "percent_of_travel": 29.12504077267534
+  },
+  "naive": {
+   "max_diff_rad": 0.3382439946731609,
+   "percent_of_travel": 28.253217365931796
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "part": "T01",
+ "load": "knee bearing reaction with lateral wheel offset, clamped at the hip output",
+ "material": {
+  "E": 1900.0,
+  "nu": 0.36,
+  "limit": 33.0,
+  "weak": 18.0,
+  "note": "typical printed ABS, estimate: 33 MPa along beads, 18 MPa across layers"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 6.0,
+   "tets": 21511,
+   "dofs": 114171,
+   "volume_mm3": 94100.44131547674,
+   "p99_MPa": 6.538436793299302,
+   "p999_MPa": 9.837770132682474,
+   "layer_p999_MPa": 7.748010961209697,
+   "peak_MPa": 18.457221819219463,
+   "peak_at_mm": [
+    -1.6,
+    76.7,
+    -9.8
+   ],
+   "disp_mm": 2.168641984661055,
+   "reaction_error_N": 2.1596329935719204e-10,
+   "solve_s": 7.6
+  },
+  {
+   "size_mm": 4.0,
+   "tets": 32686,
+   "dofs": 168504,
+   "volume_mm3": 94094.71067361765,
+   "p99_MPa": 6.835411018601936,
+   "p999_MPa": 9.969538120185874,
+   "layer_p999_MPa": 7.801325915766867,
+   "peak_MPa": 20.060804255778514,
+   "peak_at_mm": [
+    -1.5,
+    76.8,
+    -10.0
+   ],
+   "disp_mm": 2.1749138192287827,
+   "reaction_error_N": 3.9229140617702916e-10,
+   "solve_s": 14.6
+  }
+ ],
+ "print_factor": 1.4187809406958554,
+ "printed_p999_MPa": 14.144590672460504,
+ "printed_disp_mm": 3.0857262743778278,
+ "sf_strong": 2.3330473651846955,
+ "sf_layers": 1.6262553473983856,
+ "mesh_change_percent": 1.3394090909447876,
+ "step_sha256": "f6f9e0fedf84ea5611454a52a50d1093f4e91b4e11ffd7eff49592c39a1d9799"
+}

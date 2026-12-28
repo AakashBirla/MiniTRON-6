@@ -1,0 +1,83 @@
+{
+ "base_link": [
+  "loop_base_link_33383F",
+  "loop_base_link_565C64",
+  "loop_base_link_C6CBD0",
+  "loop_base_link_9AA5AD",
+  "loop_base_link_1D6B4F",
+  "loop_base_link_3E5C8A",
+  "loop_base_link_C8352B",
+  "loop_base_link_14171B",
+  "loop_base_link_C9CDD1"
+ ],
+ "left_thigh": [
+  "loop_left_thigh_565C64",
+  "loop_left_thigh_9AA5AD",
+  "loop_left_thigh_33383F"
+ ],
+ "left_shank": [
+  "left_shank_33383F",
+  "left_shank_565C64",
+  "left_shank_C6CBD0",
+  "left_shank_9AA5AD",
+  "left_shank_E8762C"
+ ],
+ "left_wheel": [
+  "left_wheel_565C64",
+  "left_wheel_9AA5AD",
+  "left_wheel_33383F",
+  "left_wheel_1B1C1E"
+ ],
+ "right_thigh": [
+  "loop_right_thigh_565C64",
+  "loop_right_thigh_9AA5AD",
+  "loop_right_thigh_33383F"
+ ],
+ "right_shank": [
+  "right_shank_33383F",
+  "right_shank_565C64",
+  "right_shank_C6CBD0",
+  "right_shank_9AA5AD",
+  "right_shank_E8762C"
+ ],
+ "right_wheel": [
+  "right_wheel_565C64",
+  "right_wheel_9AA5AD",
+  "right_wheel_33383F",
+  "right_wheel_1B1C1E"
+ ],
+ "left_crank": [
+  "loop_left_crank_565C64",
+  "loop_left_crank_9AA5AD",
+  "loop_left_crank_E8762C"
+ ],
+ "left_bell": [
+  "loop_left_bell_E8762C",
+  "loop_left_bell_9AA5AD"
+ ],
+ "left_rod1": [
+  "loop_left_rod1_C6CBD0",
+  "loop_left_rod1_9AA5AD"
+ ],
+ "left_rod2": [
+  "loop_left_rod2_C6CBD0",
+  "loop_left_rod2_9AA5AD"
+ ],
+ "right_crank": [
+  "loop_right_crank_565C64",
+  "loop_right_crank_9AA5AD",
+  "loop_right_crank_E8762C"
+ ],
+ "right_bell": [
+  "loop_right_bell_E8762C",
+  "loop_right_bell_9AA5AD"
+ ],
+ "right_rod1": [
+  "loop_right_rod1_C6CBD0",
+  "loop_right_rod1_9AA5AD"
+ ],
+ "right_rod2": [
+  "loop_right_rod2_C6CBD0",
+  "loop_right_rod2_9AA5AD"
+ ]
+}

@@ -1,0 +1,75 @@
+code,name,qty,material,group,make_or_buy,mass_each_g,size_x,size_y,size_z,print_up,infill
+A01,5010 360KV brushless motor,6,other,motor,buy,92.0,50.0,27.7,50.0,,
+A02,"Rotor pinion 12T module 1, EN8 steel",6,steel,gear,machine,13.87,20.0,15.7,20.0,,
+A04,Planet gear 21T module 1,18,abs,gear,print,2.93,22.4,10.8,22.5,+y,1.0
+A05,623ZZ bearing 3x10x4,36,steel,gear,buy,1.6,10.0,4.0,10.0,,
+A06,Planet dowel 3 x 18,18,steel,gear,buy,1.0,3.0,18.0,3.0,,
+A07,Rear planet carrier,6,abs,gear,print,4.97,51.0,3.4,51.0,+y,1.0
+A08,Output carrier,6,abs,gear,print,13.48,51.0,24.0,51.0,-y,1.0
+A09,6806ZZ bearing 30x42x7,6,steel,gear,buy,26.0,42.0,7.0,42.0,,
+A10,Gear housing with 54T ring,6,abs,gear,print,25.46,64.0,24.9,64.0,-y,0.6
+A11,Motor can,4,abs,actuator,print,14.81,58.4,24.0,65.6,-y,1.0
+A12,"Motor plate, 5 mm 6061",6,alloy,actuator,laser cut,30.21,58.4,5.0,58.4,,
+A13,Diametric magnet 6 x 2.5,6,steel,sensor,buy,0.55,6.0,2.5,6.0,,
+A14,MT6816 encoder module,6,pcb,sensor,buy,2.0,22.0,4.5,22.0,,
+A15,Encoder cap,6,abs,sensor,print,5.66,56.4,5.7,44.0,+y,1.0
+H03,M3 x 8 countersunk screw,66,steel,fastener,buy,0.46,5.7,8.0,5.7,,
+H02,M3 x 35 socket head screw,24,steel,fastener,buy,2.28,5.5,38.0,5.5,,
+H04,M3 x 10 socket head screw,18,steel,fastener,buy,1.01,5.5,13.0,5.5,,
+H10,M3 x 5 heat-set insert,138,brass,fastener,buy,0.4,4.5,5.0,4.5,,
+L01,"Knee motor crank, 5 mm 6061",2,alloy,linkage,laser cut,8.91,33.4,5.0,39.9,,
+L02,"Hip bell crank, 5 mm 6061",2,alloy,linkage,laser cut,9.96,46.0,5.0,52.0,,
+L08,6805ZZ bearing 25x37x7,2,steel,linkage,buy,21.0,37.0,7.0,37.0,,
+L03,"Drive rod, 5 mm 6061",2,alloy,linkage,laser cut,9.21,18.0,5.0,84.0,,
+L04,"Thigh rod, 5 mm 6061",2,alloy,linkage,laser cut,16.36,18.0,5.0,168.0,,
+L06,624ZZ bearing 4x13x5,8,steel,linkage,buy,3.0,13.0,5.0,13.0,,
+L07,Pin spacer 4 x 7 x 1.5,6,steel,linkage,machine,0.3,7.0,1.5,7.0,,
+L12,Pin spacer 4 x 7 x 2.8,2,steel,linkage,machine,0.56,7.0,2.8,7.0,,
+H20,M4 x 12 button head screw,6,steel,fastener,buy,1.78,7.6,14.2,7.6,,
+H21,M4 x 22 button head screw,2,steel,fastener,buy,2.68,7.6,24.2,7.6,,
+L05,"Shin lever, 5 mm 6061",2,alloy,linkage,laser cut,21.9,27.2,5.0,97.5,,
+T01,Thigh beam,2,abs,thigh,print,76.67,57.9,27.8,193.9,-y,0.55
+H23,M3 x 20 socket head screw,8,steel,fastener,buy,1.52,5.5,23.0,5.5,,
+H24,M3 x 12 countersunk screw,16,steel,fastener,buy,0.66,5.7,12.0,5.7,,
+T02,Inner knee cheek,2,abs,thigh,print,11.42,41.5,7.5,123.8,-y,1.0
+H25,M3 x 12 countersunk screw,6,steel,fastener,buy,0.66,5.7,12.0,5.7,,
+L09,608ZZ bearing 8x22x7,4,steel,linkage,buy,12.0,22.0,7.0,22.0,,
+L10,Knee axle sleeve 8 x 5.2 x 29.6,2,alloy,linkage,machine,2.3,8.0,29.6,8.0,,
+H26,M5 x 40 button head screw,2,steel,fastener,buy,7.02,9.5,42.8,9.5,,
+H27,M5 nyloc nut,2,steel,fastener,buy,1.2,8.8,5.0,7.6,,
+H28,M5 washer 10 x 1,4,steel,fastener,buy,0.45,10.0,1.0,10.0,,
+T03,Hip drum cap,2,abs,thigh,print,12.96,54.0,9.2,54.0,-y,1.0
+H29,M4 x 16 button head screw,2,steel,fastener,buy,2.14,7.6,18.2,7.6,,
+S01,Shin with wheel motor can,2,abs,shin,print,55.45,61.6,26.4,193.8,-y,0.4
+S02,Knee hub shim,2,steel,linkage,machine,0.4,12.4,0.7,12.4,,
+H30,M3 x 10 countersunk screw,6,steel,fastener,buy,0.56,5.7,10.0,5.7,,
+W01,"Wheel rim, split spoke",2,abs,wheel,print,74.05,115.0,28.5,115.0,-y,1.0
+W02,"Bonded rubber tread, 6 mm",2,rubber,wheel,buy,51.11,127.3,22.8,127.3,,
+H22,M3 x 12 socket head screw,12,steel,fastener,buy,1.11,5.5,15.0,5.5,,
+B01,Torso side plate,2,abs,chassis,print,43.43,149.1,9.6,120.3,-y,1.0
+H31,M3 x 10 countersunk screw,32,steel,fastener,buy,0.56,5.7,10.0,5.7,,
+B02,Lower deck and battery cradle,1,abs,chassis,print,59.06,115.0,110.8,24.2,+z,1.0
+B03,Electronics frame,1,abs,chassis,print,38.34,68.0,88.5,62.5,-z,0.8
+B12,"Driver card plate, single boards",2,abs,chassis,print,10.69,10.4,101.5,65.9,,1.0
+B13,"Driver card plate, dual board",1,abs,chassis,print,8.38,10.4,70.0,65.9,,1.0
+E01,"MKS ESP32 FOC Mega, 1 mOhm shunts",4,pcb,electronics,buy,32.0,11.6,50.0,55.0,,
+E02,"MKS ESP32 FOC V2.0 dual, 5 mOhm shunts",1,pcb,electronics,buy,30.0,11.6,52.0,52.0,,
+E03,ESP32 master controller,1,pcb,electronics,buy,10.0,52.5,28.3,4.8,,
+E04,BMI270/MPU-6050 IMU module,1,pcb,electronics,buy,2.0,21.0,16.0,2.6,,
+E05,SN65HVD230 CAN transceiver,6,pcb,electronics,buy,2.2,22.0,11.5,6.6,,
+E06,4S 1500 mAh LiPo pack,1,other,electronics,buy,189.0,39.5,75.0,34.5,,
+E07,"Power board: relay, branch fuses, precharge, buck, brake",1,other,electronics,buy,118.0,42.0,88.0,26.9,,
+B04,Power shelf,1,abs,chassis,print,12.46,42.2,110.6,8.6,-z,1.0
+E08,Torso loom and connectors,1,other,electronics,buy,70.0,9.0,34.0,10.0,,
+E09,40 mm 5 V fan,1,other,electronics,buy,12.0,10.4,40.0,40.0,,
+E10,Latching stop button,1,other,electronics,buy,28.0,41.0,29.0,29.0,,
+B11,Visor strip,1,abs,shell,print,1.19,3.3,104.0,9.0,-x,1.0
+B05,Nose shell with visor,1,abs,shell,print,57.31,43.5,125.0,153.6,-x,1.0
+B06,Rear battery door,1,abs,shell,print,9.3,2.4,91.3,47.3,+x,1.0
+B07,Torso hood,1,abs,shell,print,96.83,110.0,125.0,101.3,-z,1.0
+B08,Roof rail,2,abs,shell,print,1.51,72.0,6.5,4.2,+z,1.0
+B09,Side handle,2,abs,shell,print,5.76,62.0,24.5,9.8,+z,0.6
+H32,M3 x 16 socket head screw,10,steel,fastener,buy,1.31,5.5,19.0,5.5,,
+H33,M3 x 8 button head screw,6,steel,fastener,buy,0.7,5.7,9.7,5.7,,
+B10,Knee drive cover,2,abs,shell,print,15.07,70.0,18.9,70.0,-y,1.0
+L11,Knee extension spring,2,steel,linkage,buy,9.0,10.9,9.2,105.7,,

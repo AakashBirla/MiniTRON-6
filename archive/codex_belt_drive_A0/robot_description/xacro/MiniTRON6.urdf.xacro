@@ -1,0 +1,602 @@
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="MiniTRON6">
+  <xacro:arg name="mesh_root" default="../meshes/visual"/>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="6.38572576713e-05 0.000162289721876 0.0574783186624" rpy="0 0 0" />
+      <mass value="1.4155489995831343" />
+      <inertia ixx="0.004908693692562834" ixy="-4.025609849536831e-05" ixz="-6.222725124566381e-05" iyy="0.003965367776701457" iyz="2.973336482664599e-05" izz="0.003466839721882097" />
+    </inertial>
+    <visual name="base_link_465D73">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_465D73.stl" />
+      </geometry>
+      <material name="finish_base_link_465D73">
+        <color rgba="0.274509803922 0.364705882353 0.450980392157 1" />
+      </material>
+    </visual>
+    <visual name="base_link_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_253342.stl" />
+      </geometry>
+      <material name="finish_base_link_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="base_link_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_97A5B0.stl" />
+      </geometry>
+      <material name="finish_base_link_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="base_link_D49B46">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_D49B46.stl" />
+      </geometry>
+      <material name="finish_base_link_D49B46">
+        <color rgba="0.83137254902 0.607843137255 0.274509803922 1" />
+      </material>
+    </visual>
+    <visual name="base_link_167D71">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_167D71.stl" />
+      </geometry>
+      <material name="finish_base_link_167D71">
+        <color rgba="0.0862745098039 0.490196078431 0.443137254902 1" />
+      </material>
+    </visual>
+    <visual name="base_link_D2DAE0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_D2DAE0.stl" />
+      </geometry>
+      <material name="finish_base_link_D2DAE0">
+        <color rgba="0.823529411765 0.854901960784 0.878431372549 1" />
+      </material>
+    </visual>
+    <visual name="base_link_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_18212D.stl" />
+      </geometry>
+      <material name="finish_base_link_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <visual name="base_link_CB5240">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/base_link_CB5240.stl" />
+      </geometry>
+      <material name="finish_base_link_CB5240">
+        <color rgba="0.796078431373 0.321568627451 0.250980392157 1" />
+      </material>
+    </visual>
+    <collision name="base_link_contact0">
+      <origin xyz="0 0 0.06" rpy="0 0 0" />
+      <geometry>
+        <box size="0.127 0.16 0.165" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_thigh">
+    <inertial>
+      <origin xyz="-0.000925842197546 0.0125388594989 -0.0784651927276" rpy="0 0 0" />
+      <mass value="0.40126796013925503" />
+      <inertia ixx="0.0010342864339867729" ixy="-2.3633713229844785e-06" ixz="-9.803208978116088e-06" iyy="0.0009919182089537615" iyz="0.00012001399904479114" izz="0.00018214101517086834" />
+    </inertial>
+    <visual name="left_thigh_D2DAE0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_D2DAE0.stl" />
+      </geometry>
+      <material name="finish_left_thigh_D2DAE0">
+        <color rgba="0.823529411765 0.854901960784 0.878431372549 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_97A5B0.stl" />
+      </geometry>
+      <material name="finish_left_thigh_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_253342.stl" />
+      </geometry>
+      <material name="finish_left_thigh_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_D49B46">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_D49B46.stl" />
+      </geometry>
+      <material name="finish_left_thigh_D49B46">
+        <color rgba="0.83137254902 0.607843137255 0.274509803922 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_167D71">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_167D71.stl" />
+      </geometry>
+      <material name="finish_left_thigh_167D71">
+        <color rgba="0.0862745098039 0.490196078431 0.443137254902 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_465D73">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_465D73.stl" />
+      </geometry>
+      <material name="finish_left_thigh_465D73">
+        <color rgba="0.274509803922 0.364705882353 0.450980392157 1" />
+      </material>
+    </visual>
+    <visual name="left_thigh_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_thigh_18212D.stl" />
+      </geometry>
+      <material name="finish_left_thigh_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="left_thigh_contact0">
+      <origin xyz="0 0.026 -0.0825" rpy="0 0 0" />
+      <geometry>
+        <box size="0.048 0.056 0.141" />
+      </geometry>
+    </collision>
+    <collision name="left_thigh_contact1">
+      <origin xyz="0 0.026 -0.15" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.021" length="0.056" />
+      </geometry>
+    </collision>
+    <collision name="left_thigh_contact2">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.022" length="0.006" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shank">
+    <inertial>
+      <origin xyz="-0.000797995121091 -0.0111732080588 -0.0831090854591" rpy="0 0 0" />
+      <mass value="0.3376684644646778" />
+      <inertia ixx="0.0008905649031122267" ixy="1.04637359779903e-06" ixz="1.1835194133646822e-05" iyy="0.000881685343734903" iyz="-5.775368999367422e-05" izz="0.00012765625759861608" />
+    </inertial>
+    <visual name="left_shank_F47731">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_F47731.stl" />
+      </geometry>
+      <material name="finish_left_shank_F47731">
+        <color rgba="0.956862745098 0.466666666667 0.192156862745 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_97A5B0.stl" />
+      </geometry>
+      <material name="finish_left_shank_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_253342.stl" />
+      </geometry>
+      <material name="finish_left_shank_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_D49B46">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_D49B46.stl" />
+      </geometry>
+      <material name="finish_left_shank_D49B46">
+        <color rgba="0.83137254902 0.607843137255 0.274509803922 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_167D71">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_167D71.stl" />
+      </geometry>
+      <material name="finish_left_shank_167D71">
+        <color rgba="0.0862745098039 0.490196078431 0.443137254902 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_465D73">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_465D73.stl" />
+      </geometry>
+      <material name="finish_left_shank_465D73">
+        <color rgba="0.274509803922 0.364705882353 0.450980392157 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_D2DAE0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_D2DAE0.stl" />
+      </geometry>
+      <material name="finish_left_shank_D2DAE0">
+        <color rgba="0.823529411765 0.854901960784 0.878431372549 1" />
+      </material>
+    </visual>
+    <visual name="left_shank_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_shank_18212D.stl" />
+      </geometry>
+      <material name="finish_left_shank_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="left_shank_contact0">
+      <origin xyz="0 -0.026 -0.0825" rpy="0 0 0" />
+      <geometry>
+        <box size="0.048 0.056 0.141" />
+      </geometry>
+    </collision>
+    <collision name="left_shank_contact1">
+      <origin xyz="0 -0.026 -0.15" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.021" length="0.056" />
+      </geometry>
+    </collision>
+    <collision name="left_shank_contact2">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.022" length="0.006" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wheel">
+    <inertial>
+      <origin xyz="1.47317548183e-10 -0.00994301617878 -4.58285613749e-10" rpy="0 0 0" />
+      <mass value="0.11255792505526813" />
+      <inertia ixx="0.00012047579399088212" ixy="-1.7604360123199498e-13" ixz="-3.7084236005629223e-10" iyy="0.0001564282025161527" iyz="-5.053497406820658e-13" izz="0.00012053652929120666" />
+    </inertial>
+    <visual name="left_wheel_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_wheel_97A5B0.stl" />
+      </geometry>
+      <material name="finish_left_wheel_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="left_wheel_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_wheel_253342.stl" />
+      </geometry>
+      <material name="finish_left_wheel_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="left_wheel_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/left_wheel_18212D.stl" />
+      </geometry>
+      <material name="finish_left_wheel_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="left_wheel_contact0">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.055" length="0.022" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_thigh">
+    <inertial>
+      <origin xyz="-0.000925842197546 -0.0125388594989 -0.0784651927276" rpy="0 0 0" />
+      <mass value="0.40126796013925503" />
+      <inertia ixx="0.0010342864339867729" ixy="2.3633713229844785e-06" ixz="-9.803208978116088e-06" iyy="0.0009919182089537615" iyz="-0.00012001399904479114" izz="0.00018214101517086834" />
+    </inertial>
+    <visual name="right_thigh_D2DAE0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_D2DAE0.stl" />
+      </geometry>
+      <material name="finish_right_thigh_D2DAE0">
+        <color rgba="0.823529411765 0.854901960784 0.878431372549 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_97A5B0.stl" />
+      </geometry>
+      <material name="finish_right_thigh_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_253342.stl" />
+      </geometry>
+      <material name="finish_right_thigh_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_D49B46">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_D49B46.stl" />
+      </geometry>
+      <material name="finish_right_thigh_D49B46">
+        <color rgba="0.83137254902 0.607843137255 0.274509803922 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_167D71">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_167D71.stl" />
+      </geometry>
+      <material name="finish_right_thigh_167D71">
+        <color rgba="0.0862745098039 0.490196078431 0.443137254902 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_465D73">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_465D73.stl" />
+      </geometry>
+      <material name="finish_right_thigh_465D73">
+        <color rgba="0.274509803922 0.364705882353 0.450980392157 1" />
+      </material>
+    </visual>
+    <visual name="right_thigh_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_thigh_18212D.stl" />
+      </geometry>
+      <material name="finish_right_thigh_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="right_thigh_contact0">
+      <origin xyz="0 -0.026 -0.0825" rpy="0 0 0" />
+      <geometry>
+        <box size="0.048 0.056 0.141" />
+      </geometry>
+    </collision>
+    <collision name="right_thigh_contact1">
+      <origin xyz="0 -0.026 -0.15" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.021" length="0.056" />
+      </geometry>
+    </collision>
+    <collision name="right_thigh_contact2">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.022" length="0.006" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_shank">
+    <inertial>
+      <origin xyz="-0.000797995121091 0.0111732080588 -0.0831090854591" rpy="0 0 0" />
+      <mass value="0.3376684644646778" />
+      <inertia ixx="0.0008905649031122267" ixy="-1.04637359779903e-06" ixz="1.1835194133646822e-05" iyy="0.000881685343734903" iyz="5.775368999367422e-05" izz="0.00012765625759861608" />
+    </inertial>
+    <visual name="right_shank_F47731">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_F47731.stl" />
+      </geometry>
+      <material name="finish_right_shank_F47731">
+        <color rgba="0.956862745098 0.466666666667 0.192156862745 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_97A5B0.stl" />
+      </geometry>
+      <material name="finish_right_shank_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_253342.stl" />
+      </geometry>
+      <material name="finish_right_shank_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_D49B46">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_D49B46.stl" />
+      </geometry>
+      <material name="finish_right_shank_D49B46">
+        <color rgba="0.83137254902 0.607843137255 0.274509803922 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_167D71">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_167D71.stl" />
+      </geometry>
+      <material name="finish_right_shank_167D71">
+        <color rgba="0.0862745098039 0.490196078431 0.443137254902 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_465D73">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_465D73.stl" />
+      </geometry>
+      <material name="finish_right_shank_465D73">
+        <color rgba="0.274509803922 0.364705882353 0.450980392157 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_D2DAE0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_D2DAE0.stl" />
+      </geometry>
+      <material name="finish_right_shank_D2DAE0">
+        <color rgba="0.823529411765 0.854901960784 0.878431372549 1" />
+      </material>
+    </visual>
+    <visual name="right_shank_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_shank_18212D.stl" />
+      </geometry>
+      <material name="finish_right_shank_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="right_shank_contact0">
+      <origin xyz="0 0.026 -0.0825" rpy="0 0 0" />
+      <geometry>
+        <box size="0.048 0.056 0.141" />
+      </geometry>
+    </collision>
+    <collision name="right_shank_contact1">
+      <origin xyz="0 0.026 -0.15" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.021" length="0.056" />
+      </geometry>
+    </collision>
+    <collision name="right_shank_contact2">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.022" length="0.006" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wheel">
+    <inertial>
+      <origin xyz="1.47317548183e-10 0.00994301617878 -4.58285613749e-10" rpy="0 0 0" />
+      <mass value="0.11255792505526813" />
+      <inertia ixx="0.00012047579399088212" ixy="1.7604360123199498e-13" ixz="-3.7084236005629223e-10" iyy="0.0001564282025161527" iyz="5.053497406820658e-13" izz="0.00012053652929120666" />
+    </inertial>
+    <visual name="right_wheel_97A5B0">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_wheel_97A5B0.stl" />
+      </geometry>
+      <material name="finish_right_wheel_97A5B0">
+        <color rgba="0.592156862745 0.647058823529 0.690196078431 1" />
+      </material>
+    </visual>
+    <visual name="right_wheel_253342">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_wheel_253342.stl" />
+      </geometry>
+      <material name="finish_right_wheel_253342">
+        <color rgba="0.145098039216 0.2 0.258823529412 1" />
+      </material>
+    </visual>
+    <visual name="right_wheel_18212D">
+      <geometry>
+        <mesh filename="$(arg mesh_root)/right_wheel_18212D.stl" />
+      </geometry>
+      <material name="finish_right_wheel_18212D">
+        <color rgba="0.0941176470588 0.129411764706 0.176470588235 1" />
+      </material>
+    </visual>
+    <collision name="right_wheel_contact0">
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.055" length="0.022" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="imu_link" />
+  <joint name="imu_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0 0 0.137" rpy="0 0 0" />
+  </joint>
+  <joint name="left_hip_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="left_thigh" />
+    <origin xyz="0 0.086 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.6977" velocity="5.235" lower="-0.35" upper="1.2" />
+    <dynamics damping="0.005" friction="0.025" />
+  </joint>
+  <transmission name="left_hip_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="left_hip_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="left_hip_joint_bldc">
+      <mechanicalReduction>16</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <joint name="left_knee_joint" type="revolute">
+    <parent link="left_thigh" />
+    <child link="left_shank" />
+    <origin xyz="0 0.06 -0.15" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.6977" velocity="5.235" lower="-1.85" upper="-0.12" />
+    <dynamics damping="0.005" friction="0.025" />
+  </joint>
+  <transmission name="left_knee_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="left_knee_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="left_knee_joint_bldc">
+      <mechanicalReduction>16</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="left_shank" />
+    <child link="left_wheel" />
+    <origin xyz="0 0.017 -0.15" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.4775" velocity="20.94" />
+    <dynamics damping="0.001" friction="0.008" />
+  </joint>
+  <transmission name="left_wheel_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="left_wheel_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="left_wheel_joint_bldc">
+      <mechanicalReduction>4</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <joint name="right_hip_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="right_thigh" />
+    <origin xyz="0 -0.086 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.6977" velocity="5.235" lower="-0.35" upper="1.2" />
+    <dynamics damping="0.005" friction="0.025" />
+  </joint>
+  <transmission name="right_hip_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="right_hip_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="right_hip_joint_bldc">
+      <mechanicalReduction>16</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <joint name="right_knee_joint" type="revolute">
+    <parent link="right_thigh" />
+    <child link="right_shank" />
+    <origin xyz="0 -0.06 -0.15" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="1.6977" velocity="5.235" lower="-1.85" upper="-0.12" />
+    <dynamics damping="0.005" friction="0.025" />
+  </joint>
+  <transmission name="right_knee_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="right_knee_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="right_knee_joint_bldc">
+      <mechanicalReduction>16</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="right_shank" />
+    <child link="right_wheel" />
+    <origin xyz="0 -0.017 -0.15" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.4775" velocity="20.94" />
+    <dynamics damping="0.001" friction="0.008" />
+  </joint>
+  <transmission name="right_wheel_joint_transmission">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="right_wheel_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="right_wheel_joint_bldc">
+      <mechanicalReduction>4</mechanicalReduction>
+    </actuator>
+  </transmission>
+</robot>

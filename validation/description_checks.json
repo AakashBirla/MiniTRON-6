@@ -1,0 +1,107 @@
+[
+ {
+  "check": "URDF parses, meshes load",
+  "passed": true,
+  "note": "36 meshes"
+ },
+ {
+  "check": "six actuated joints, expected names",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "wheels continuous, legs limited",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "axes are +Y",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "URDF mass equals CAD",
+  "passed": true,
+  "note": "3.6202 kg"
+ },
+ {
+  "check": "inertia tensors physical",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "URDF kinematics match analytic FK, stand",
+  "passed": true,
+  "note": "5.6e-17 m"
+ },
+ {
+  "check": "URDF kinematics match analytic FK, crouch",
+  "passed": true,
+  "note": "2.8e-17 m"
+ },
+ {
+  "check": "URDF kinematics match analytic FK, extend",
+  "passed": true,
+  "note": "6.9e-18 m"
+ },
+ {
+  "check": "Xacro expands",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "MuJoCo loads MiniTRON6_closed_loop.xml",
+  "passed": true,
+  "note": "20 dof"
+ },
+ {
+  "check": "MuJoCo loads MiniTRON6_reduced.xml",
+  "passed": true,
+  "note": "12 dof"
+ },
+ {
+  "check": "MuJoCo loads MiniTRON6_reduced_diagonal.xml",
+  "passed": true,
+  "note": "12 dof"
+ },
+ {
+  "check": "USD MiniTRON6.usd",
+  "passed": true,
+  "note": "7 bodies, 6 joints, anchor errors []"
+ },
+ {
+  "check": "USD MiniTRON6.usd units",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "USD MiniTRON6.usda",
+  "passed": true,
+  "note": "7 bodies, 6 joints, anchor errors []"
+ },
+ {
+  "check": "USD MiniTRON6.usda units",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "USD MiniTRON6_closed_loop.usd",
+  "passed": true,
+  "note": "15 bodies, 18 joints, anchor errors []"
+ },
+ {
+  "check": "USD MiniTRON6_closed_loop.usd units",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "check": "USD MiniTRON6_crouch.usd",
+  "passed": true,
+  "note": "7 bodies, 6 joints, anchor errors []"
+ },
+ {
+  "check": "USD MiniTRON6_crouch.usd units",
+  "passed": true,
+  "note": ""
+ }
+]

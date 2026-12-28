@@ -1,0 +1,20 @@
+[project]
+name = "minitron6"
+version = "1.0.0"
+description = "MiniTRON-6: parametric CAD, analysis and simulation files for a six-motor wheeled biped"
+requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE" }
+dynamic = ["dependencies"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

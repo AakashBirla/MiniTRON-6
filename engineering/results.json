@@ -1,0 +1,1034 @@
+{
+ "revision": "B1",
+ "mass_kg": 3.620195904548823,
+ "com_stand_m": [
+  -0.003280465020927089,
+  -8.478037249231808e-05,
+  0.26620532378243306
+ ],
+ "link_mass_kg": {
+  "base_link": 2.221740385805553,
+  "left_thigh": 0.218107133287391,
+  "left_shank": 0.30717707464817834,
+  "left_wheel": 0.17394355143606557,
+  "right_thigh": 0.218107133287391,
+  "right_shank": 0.30717707464817834,
+  "right_wheel": 0.17394355143606557
+ },
+ "kinematics": {
+  "samples": 3049,
+  "leg_length_min_m": 0.13607883642767318,
+  "leg_length_max_m": 0.2981868293870091,
+  "hip_height_min_m": 0.198155806863206,
+  "hip_height_max_m": 0.3616855915827276,
+  "total_height_min_m": 0.336155806863206,
+  "total_height_max_m": 0.49968559158272763,
+  "ik_error_m": 1.1443916996305594e-16,
+  "jacobian_error": 3.511104254561026e-11,
+  "min_det_J_m2": 0.004910166519319554,
+  "singular": "knee straight (k = 0) or folded (k = -pi); joint limits keep |k| between 13 and 126 deg"
+ },
+ "statics": {
+  "stand": {
+   "total_height_m": 0.45254995406591425,
+   "hip_Nm": 0.303435938329351,
+   "knee_Nm": 1.2079793539557349,
+   "spring_Nm": 0.8662371652734664,
+   "motor_A_Nm": -0.03830625035291746,
+   "motor_B_Nm": 0.34174218868226847,
+   "iA": 0.30890619837364347,
+   "iB": 2.761046389293849,
+   "copper_W_total": 7.718800203226258,
+   "iA_no_spring": 7.395285089765513,
+   "iB_no_spring": 9.990333777214206,
+   "copper_W_total_no_spring": 154.49701053905517,
+   "one_leg_iA": 7.718007300678791,
+   "one_leg_iB": 13.052813671547966,
+   "one_leg_possible": true
+  },
+  "crouch": {
+   "total_height_m": 0.3504057489564394,
+   "hip_Nm": 0.2993773250203559,
+   "knee_Nm": 1.831414964936077,
+   "spring_Nm": 0.9208276800794768,
+   "motor_A_Nm": -0.6112099598362442,
+   "motor_B_Nm": 0.9105872848566001,
+   "iA": 4.9592449137349695,
+   "iB": 7.446121992561335,
+   "copper_W_total": 80.03884284251174,
+   "iA_no_spring": 12.88961815617479,
+   "iB_no_spring": 15.744034192635242,
+   "copper_W_total_no_spring": 414.0168688708584,
+   "one_leg_iA": 18.996902056092726,
+   "one_leg_iB": 27.06481684465696,
+   "one_leg_possible": false
+  },
+  "extend": {
+   "total_height_m": 0.4941907151785112,
+   "hip_Nm": 0.29897454635585796,
+   "knee_Nm": 0.5569666379882385,
+   "spring_Nm": 0.3242683035832282,
+   "motor_A_Nm": 0.06627621195084765,
+   "motor_B_Nm": 0.2326983344050103,
+   "iA": 0.5344847463603432,
+   "iB": 1.878118705563159,
+   "copper_W_total": 3.813003816278116,
+   "iA_no_spring": 2.082688007654227,
+   "iB_no_spring": 4.514338348372382,
+   "copper_W_total_no_spring": 24.71684006081222,
+   "one_leg_iA": 1.546908381204874,
+   "one_leg_iB": 6.4343996056797925,
+   "one_leg_possible": true
+  },
+  "continuous_hip_height_range_m": [
+   0.275,
+   0.355
+  ]
+ },
+ "actuator": {
+  "leg": {
+   "peak_Nm": 1.7555031140625004,
+   "cont_Nm": 0.49405205520000006,
+   "noload_rad_s": 101.44420911215755,
+   "corner_rad_s": 50.03667071072636,
+   "rotor_inertia_out": 0.0006655,
+   "backdrive_Nm": 0.05
+  },
+  "wheel": {
+   "peak_Nm": 0.5869394785329767,
+   "cont_Nm": 0.49405205520000006,
+   "noload_rad_s": 101.44420911215755
+  }
+ },
+ "motor_identification": {
+  "kt_dc": 0.026525823848649224,
+  "back_emf_V": 8.333333333333334,
+  "R_upper_bound": 0.5295950155763239,
+  "shaft_W": 89.16666666666667,
+  "efficiency_full_throttle": 0.5952380952380952
+ },
+ "wheels": {
+  "com_height_m": 0.26620532378243306,
+  "top_speed_mps": {
+   "13.2": 5.297752341981673,
+   "14.8": 5.94089280363143,
+   "16.8": 6.744855002385933
+  },
+  "accel_torque_limit": 4.675354282103845,
+  "accel_traction_limit": 7.848000000000001,
+  "lean_for_accel_deg": 25.482032327838567,
+  "grade_peak_deg": 31.36803055243239,
+  "grade_cont_deg": 25.986230276765298,
+  "static_kerb_mm": 9.281072799266395,
+  "kerb_needs_mu": 0.6096369999481808,
+  "lateral_tip_mps2": 3.2429103510550004,
+  "yaw_accel_rad_s2": 108.66888525214229,
+  "tip_speed_at_0p5m_radius": 1.2733637247571883,
+  "yaw_rate_tip_spin_note": "spinning on the spot is limited by wheel speed, not tipping",
+  "Izz": 0.014970181037636695,
+  "Iyy": 0.058459296814191805
+ },
+ "balance": {
+  "stand": {
+   "lqr_K": [
+    -1.154700538379233,
+    -1.5691203534717684,
+    -7.517787805041807,
+    -1.2037542175866494
+   ],
+   "pendulum_m": 0.22425449575226364,
+   "unstable_rad_s": 10.068210284375107,
+   "max_pitch_deg": 30.050908966785826,
+   "max_push_Ns": 7.5146484375,
+   "max_pitch_rate_rad_s": 4.8974609375,
+   "travel_m": 0.4358822410228791
+  },
+  "crouch": {
+   "lqr_K": [
+    -1.1547005383792481,
+    -1.5765100279512476,
+    -6.6110264457229855,
+    -0.9816708608276817
+   ],
+   "pendulum_m": 0.14178164287687803,
+   "unstable_rad_s": 11.239816491297915,
+   "max_pitch_deg": 34.74675691174231,
+   "max_push_Ns": 8.02734375,
+   "max_pitch_rate_rad_s": 6.5966796875,
+   "travel_m": 0.3914280027808512
+  }
+ },
+ "jump": {
+  "rail": {
+   "nominal: 15 A, 0.5 ohm, 14.8 V": {
+    "took_off": true,
+    "takeoff_mps": 1.0414322071237159,
+    "ballistic_rise_mm": 55.27935994060011,
+    "push_s": 0.19600000000000034,
+    "flight_s": 0.21699999999998204,
+    "com_rise_mm": 55.265014930902964,
+    "wheel_clearance_mm": 87.15131378754081,
+    "body_rise_mm": 47.71006103334263,
+    "landing_peak_N": 136.63117018034177,
+    "landing_peak_A": 14.999999999999995,
+    "peak_bus_W": 604.1349471673561,
+    "min_bus_V": 11.992665664491094,
+    "peak_grf_N": 140.02918017728314,
+    "peak_motor_rad_s": 111.52607598641295,
+    "peak_joint_A": 14.999999999999995,
+    "motor_heat_J_total": 216.16541129716612
+   },
+   "optimistic: 15 A, 0.25 ohm, 16.8 V": {
+    "took_off": true,
+    "takeoff_mps": 1.0414322071237159,
+    "ballistic_rise_mm": 55.27935994060011,
+    "push_s": 0.19600000000000034,
+    "flight_s": 0.21699999999998204,
+    "com_rise_mm": 55.265014930902964,
+    "wheel_clearance_mm": 87.15131378754081,
+    "body_rise_mm": 47.71006103334263,
+    "landing_peak_N": 136.63117018034177,
+    "landing_peak_A": 14.999999999999995,
+    "peak_bus_W": 379.1349471673563,
+    "min_bus_V": 15.41908668601517,
+    "peak_grf_N": 140.02918017728314,
+    "peak_motor_rad_s": 111.52607598641295,
+    "peak_joint_A": 14.999999999999995,
+    "motor_heat_J_total": 108.08270564858306
+   },
+   "pessimistic: 12 A, 0.5 ohm, 13.2 V": {
+    "took_off": true,
+    "takeoff_mps": 0.8548245990918635,
+    "ballistic_rise_mm": 37.24388864488099,
+    "push_s": 0.22750000000000037,
+    "flight_s": 0.1709999999999836,
+    "com_rise_mm": 37.309695777706374,
+    "wheel_clearance_mm": 63.2572461937142,
+    "body_rise_mm": 29.05238644603364,
+    "landing_peak_N": 116.1764533625514,
+    "landing_peak_A": 11.999999999999995,
+    "peak_bus_W": 397.43322849736796,
+    "min_bus_V": 11.210983889870441,
+    "peak_grf_N": 114.36800738941152,
+    "peak_motor_rad_s": 102.02097722328186,
+    "peak_joint_A": 11.999999999999995,
+    "motor_heat_J_total": 156.90469427091026
+   },
+   "no knee spring": {
+    "took_off": false,
+    "motor_heat_J_total": 376.0165615420376
+   },
+   "reduced: 10 A": {
+    "took_off": true,
+    "takeoff_mps": 0.7040383797032312,
+    "ballistic_rise_mm": 25.263508669477638,
+    "push_s": 0.26349999999999885,
+    "flight_s": 0.13949999999998464,
+    "com_rise_mm": 25.30746743385531,
+    "wheel_clearance_mm": 46.83077633768751,
+    "body_rise_mm": 18.21845171606018,
+    "landing_peak_N": 126.098727257414,
+    "landing_peak_A": 9.999999999999995,
+    "peak_bus_W": 287.3910221448896,
+    "min_bus_V": 13.60592408767873,
+    "peak_grf_N": 105.16753538708684,
+    "peak_motor_rad_s": 100.88203381253356,
+    "peak_joint_A": 9.999999999999995,
+    "motor_heat_J_total": 124.87806631860903
+   }
+  },
+  "drops": [
+   {
+    "drop_mm": 50.0,
+    "peak_contact_N": 139.02138727386568,
+    "peak_contact_bw": 3.9145382212826902,
+    "max_knee_flex_deg": 83.56783098558233,
+    "peak_A": 11.799063197291138,
+    "peak_tau_motor": 1.9546920962026748,
+    "body_min_z": 0.2866582655287567,
+    "bottomed": false
+   },
+   {
+    "drop_mm": 100.0,
+    "peak_contact_N": 192.58195329562753,
+    "peak_contact_bw": 5.422686621734857,
+    "max_knee_flex_deg": 103.7741342067926,
+    "peak_A": 14.999999999999995,
+    "peak_tau_motor": 2.429762095588235,
+    "body_min_z": 0.24817595427919353,
+    "bottomed": false
+   },
+   {
+    "drop_mm": 150.0,
+    "peak_contact_N": 231.68217780835263,
+    "peak_contact_bw": 6.523663430535341,
+    "max_knee_flex_deg": 127.93125772007001,
+    "peak_A": 14.999999999999995,
+    "peak_tau_motor": 2.429762095588235,
+    "body_min_z": 0.19416455840321245,
+    "bottomed": true
+   },
+   {
+    "drop_mm": 200.0,
+    "peak_contact_N": 277.39612037000904,
+    "peak_contact_bw": 7.810868075174689,
+    "max_knee_flex_deg": 131.86941104631748,
+    "peak_A": 14.999999999999995,
+    "peak_tau_motor": 2.429762095588235,
+    "body_min_z": 0.1846798475724887,
+    "bottomed": true
+   }
+  ],
+  "reactions": {
+   "hip": {
+    "t": 0.1585000000000001,
+    "F": [
+     15.737124179729689,
+     1.8718769589253103e-06,
+     -26.278657940128753
+    ],
+    "M": [
+     -1.081423096430622,
+     0.01110652872255305,
+     -0.6985691582294706
+    ],
+    "F_max": 30.630457727277406,
+    "M_max": 1.5883736162432367,
+    "knee": -1.0841529007008939
+   },
+   "knee": {
+    "t": 0.1585000000000001,
+    "F": [
+     -49.67294774127207,
+     1.8711175780589738e-06,
+     -48.43838424309552
+    ],
+    "M": [
+     -0.7053997146895897,
+     1.8692615937511305,
+     0.0775823587843315
+    ],
+    "F_max": 69.38068034682937,
+    "M_max": 1.999436592080807,
+    "knee": -1.0841529007008939
+   },
+   "axle": {
+    "t": 0.1435000000000001,
+    "F": [
+     -25.012776858681207,
+     5.60390930269582e-07,
+     -66.57275599800376
+    ],
+    "M": [
+     0.014061084046620825,
+     -0.6530334517572106,
+     -0.0071900269582523355
+    ],
+    "F_max": 71.11660036413386,
+    "M_max": 0.6768458417182984,
+    "knee": -0.9173915125296327
+   }
+  },
+  "targets": [
+   {
+    "mm": 50.0,
+    "v": 0.9904544411531507,
+    "PE": 1.7757060911811977,
+    "KE": 1.775706091181198,
+    "flight": 0.2019275109384609,
+    "stroke": 100.0,
+    "F": 53.27118273543593,
+    "ratio": 0.9660008906359502,
+    "P": 26.381339762896783,
+    "ok": "yes, on the rail"
+   },
+   {
+    "mm": 100.0,
+    "v": 1.4007141035914503,
+    "PE": 3.5514121823623954,
+    "KE": 3.5514121823623954,
+    "flight": 0.2855686245854129,
+    "stroke": 100.0,
+    "F": 71.0282436472479,
+    "ratio": 1.2880011875146002,
+    "P": 49.74513131501499,
+    "ok": "no"
+   },
+   {
+    "mm": 150.0,
+    "v": 1.7155174146594956,
+    "PE": 5.327118273543593,
+    "KE": 5.327118273543593,
+    "flight": 0.34974870839133443,
+    "stroke": 100.0,
+    "F": 88.78530455905987,
+    "ratio": 1.61000148439325,
+    "P": 76.15636806845716,
+    "ok": "no"
+   },
+   {
+    "mm": 200.0,
+    "v": 1.9809088823063015,
+    "PE": 7.102824364724791,
+    "KE": 7.102824364724792,
+    "flight": 0.4038550218769218,
+    "stroke": 100.0,
+    "F": 106.54236547087186,
+    "ratio": 1.9320017812719004,
+    "P": 105.52535905158713,
+    "ok": "no"
+   }
+  ],
+  "ratio_sweep": [
+   {
+    "layout": "knee motor on thigh",
+    "N": 4.5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 233.92702599075542,
+    "rpm": 11.787350346029184,
+    "V": 13.872558502671758,
+    "land": 87.56426446179628,
+    "hold_A": 11.104102805034579,
+    "hold_W": 61.6505495523884,
+    "J": 0.0004455
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 233.51101441599224,
+    "rpm": 6.497666746391441,
+    "V": 13.874325772396723,
+    "land": 113.84210262987956,
+    "hold_A": 9.993692524531122,
+    "hold_W": 49.93694513743461,
+    "J": 0.0005499999999999999
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 5.5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 233.00432971245664,
+    "rpm": 0.055053297461938044,
+    "V": 13.87647758166543,
+    "land": 140.11994079796284,
+    "hold_A": 9.08517502230102,
+    "hold_W": 41.270202592921166,
+    "J": 0.0006655
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 6,
+    "jump": 33.64192857786185,
+    "v": 0.8124374675614423,
+    "P": 383.88335380458,
+    "rpm": 1918.516816588037,
+    "V": 13.200553037491176,
+    "land": 166.3977789660461,
+    "hold_A": 8.328077103775934,
+    "hold_W": 34.67843412321847,
+    "J": 0.0007920000000000001
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 6.5,
+    "jump": 38.72313097970957,
+    "v": 0.8716351471928503,
+    "P": 392.9585935131711,
+    "rpm": 2142.0557161447086,
+    "V": 13.157367224415653,
+    "land": 192.67561713412937,
+    "hold_A": 7.687455788100862,
+    "hold_W": 29.548488247002723,
+    "J": 0.0009295
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 7,
+    "jump": 43.825216101546836,
+    "v": 0.9272813704115644,
+    "P": 392.9939927775845,
+    "rpm": 2274.9620193510523,
+    "V": 13.157198137743121,
+    "land": 218.95345530221266,
+    "hold_A": 7.138351803236515,
+    "hold_W": 25.478033233385002,
+    "J": 0.001078
+   },
+   {
+    "layout": "knee motor on thigh",
+    "N": 8,
+    "jump": 52.73998478991178,
+    "v": 1.0172308005453183,
+    "P": 393.1439568724419,
+    "rpm": 2526.477286759809,
+    "V": 13.156481770319065,
+    "land": 271.50913163837924,
+    "hold_A": 6.24605782783195,
+    "hold_W": 19.50661919431039,
+    "J": 0.001408
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 4.5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 458.9360094634357,
+    "rpm": 5.950788641710324,
+    "V": 12.83309483439329,
+    "land": 87.56426446179628,
+    "hold_A": 11.104102805034579,
+    "hold_W": 61.6505495523884,
+    "J": 0.0004455
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 458.51712114611513,
+    "rpm": 3.2876576176856815,
+    "V": 12.835214654175461,
+    "land": 113.84210262987956,
+    "hold_A": 9.993692524531122,
+    "hold_W": 49.93694513743461,
+    "J": 0.0005499999999999999
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 5.5,
+    "jump": 0.0,
+    "v": 0,
+    "P": 458.0043922329561,
+    "rpm": 0.027924130051924373,
+    "V": 12.837808237441573,
+    "land": 140.11994079796284,
+    "hold_A": 9.08517502230102,
+    "hold_W": 41.270202592921166,
+    "J": 0.0006655
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 6,
+    "jump": 41.151345879718036,
+    "v": 0.8985484996148332,
+    "P": 624.6269751796697,
+    "rpm": 1059.350305778032,
+    "V": 11.917246546859953,
+    "land": 166.3977789660461,
+    "hold_A": 8.328077103775934,
+    "hold_W": 34.67843412321847,
+    "J": 0.0007920000000000001
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 6.5,
+    "jump": 47.91081211271514,
+    "v": 0.9695411975008958,
+    "P": 652.6960396836918,
+    "rpm": 1237.8026363996298,
+    "V": 11.743007922787726,
+    "land": 192.67561713412937,
+    "hold_A": 7.687455788100862,
+    "hold_W": 29.548488247002723,
+    "J": 0.0009295
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 7,
+    "jump": 54.01004439838183,
+    "v": 1.029406174013082,
+    "P": 681.1246104113386,
+    "rpm": 1418.54056950255,
+    "V": 11.55910404142243,
+    "land": 218.95345530221266,
+    "hold_A": 7.138351803236515,
+    "hold_W": 25.478033233385002,
+    "J": 0.001078
+   },
+   {
+    "layout": "both motors in torso",
+    "N": 8,
+    "jump": 65.48844310736571,
+    "v": 1.1335269091497189,
+    "P": 685.9693347900235,
+    "rpm": 1646.4238356075248,
+    "V": 11.526946399766869,
+    "land": 271.50913163837924,
+    "hold_A": 6.24605782783195,
+    "hold_W": 19.50661919431039,
+    "J": 0.001408
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 4.5,
+    "jump": 65.73844331009741,
+    "v": 1.1356884510041085,
+    "P": 615.828247233909,
+    "rpm": 1003.4113731427329,
+    "V": 11.970497391109092,
+    "land": 189.14667459483445,
+    "hold_A": 2.554771280784578,
+    "hold_W": 3.2634281485608363,
+    "J": 0.0004455
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 5,
+    "jump": 72.89093401597823,
+    "v": 1.1958763002056245,
+    "P": 642.5726380815431,
+    "rpm": 1173.4419374720621,
+    "V": 11.806643269600471,
+    "land": 215.42451276291771,
+    "hold_A": 2.2992941527061204,
+    "hold_W": 2.643376800334278,
+    "J": 0.0005499999999999999
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 5.5,
+    "jump": 79.31547478544957,
+    "v": 1.2474652761862834,
+    "P": 670.6753394694124,
+    "rpm": 1352.1081184810328,
+    "V": 11.627630107895241,
+    "land": 241.70235093100095,
+    "hold_A": 2.090267411551018,
+    "hold_W": 2.1846089258960966,
+    "J": 0.0006655
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 6,
+    "jump": 85.33099744968412,
+    "v": 1.2939065537985355,
+    "P": 685.828938347405,
+    "rpm": 1497.7234879077885,
+    "V": 11.527881828600806,
+    "land": 267.98018909908427,
+    "hold_A": 1.9160784605884333,
+    "hold_W": 1.8356783335654703,
+    "J": 0.0007920000000000001
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 6.5,
+    "jump": 91.32237704441397,
+    "v": 1.3385608083353562,
+    "P": 685.9869359271543,
+    "rpm": 1590.795033669694,
+    "V": 11.526829112527743,
+    "land": 294.25802726716756,
+    "hold_A": 1.7686878097739385,
+    "hold_W": 1.5641282842214659,
+    "J": 0.0009295
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 7,
+    "jump": 96.94086300078638,
+    "v": 1.3791228125426063,
+    "P": 685.7493409956958,
+    "rpm": 1679.6083932876857,
+    "V": 11.528412073090177,
+    "land": 320.53586543525086,
+    "hold_A": 1.6423529662186571,
+    "hold_W": 1.3486616328236107,
+    "J": 0.001078
+   },
+   {
+    "layout": "both in torso + spring",
+    "N": 8,
+    "jump": 107.1203600940538,
+    "v": 1.4497246169688005,
+    "P": 685.9755214485033,
+    "rpm": 1843.7245926449893,
+    "V": 11.52690517462327,
+    "land": 373.0915417714174,
+    "hold_A": 1.4370588454413251,
+    "hold_W": 1.0325690626305772,
+    "J": 0.001408
+   }
+  ]
+ },
+ "flips": {
+  "Iyy_tucked": 0.029976107849612986,
+  "Iyy_extended": 0.07285755619831998,
+  "flight_s": 0.21699999999998204,
+  "rotation_needed_rad": 5.061454830783555,
+  "pitch_rate_needed": 23.324676639557484,
+  "momentum_needed": 0.6991830225047238,
+  "momentum_from_push_estimate": 0.4863886113161104,
+  "momentum_from_wheels": 0.08075537282006409,
+  "shortfall_ratio": 1.2328139627006005,
+  "flight_needed_s": 0.26752062990600817,
+  "com_rise_needed_mm": 87.75938620528319,
+  "note": "35 deg lean at takeoff and landing, 45 mm ground force offset during the push (estimate). Offset pushing also costs jump height, so the real gap is larger."
+ },
+ "getup_static": {
+  "on its face": {
+   "torso_pitch_deg": 91.67324722093171,
+   "hip": 0.6813793103448276,
+   "knee": -1.8953846153846157,
+   "margin_mm": 121.628680161424,
+   "wheel_load_share": 0.4619623479397523
+  },
+  "on its back": {
+   "torso_pitch_deg": -90.24085273310465,
+   "hip": 1.0241379310344827,
+   "knee": -2.2,
+   "margin_mm": 118.45289251997801,
+   "wheel_load_share": 0.5362241657184251
+  }
+ },
+ "thermal": {
+  "ambient_C": 35.0,
+  "time_constant_s": 360.0,
+  "steady_C": {
+   "stand": 65.4935086553304,
+   "crouch": 256.7789309124223,
+   "extend": 49.109319488744944
+  },
+  "continuous_A_for_100C": 4.031128874149275,
+  "seconds_to_100C": {
+   "6": 216.13156095923247,
+   "8": 105.44544591585577,
+   "10": 63.840245501849566,
+   "12": 43.10570537718723,
+   "15": 26.986693850443917
+  },
+  "jump_rise_K_per_motor": 0.475,
+  "rule": "winding resistance rises 0.39 percent per K, so sustained loads run hotter than this constant-R model",
+  "basis": "estimate: 8 K/W and 45 J/K are typical for a 92 g outrunner in a vented printed can"
+ },
+ "energy": {
+  "energy_Wh": 22.200000000000003,
+  "usable_Wh": 17.76,
+  "modes": [
+   {
+    "mode": "balancing at stand height",
+    "W": 19.71880020322626,
+    "minutes": 54.03979902517871
+   },
+   {
+    "mode": "driving 1 m/s at stand height",
+    "W": 23.012711690164995,
+    "minutes": 46.30484292102823
+   },
+   {
+    "mode": "driving 2 m/s",
+    "W": 28.461147311633425,
+    "minutes": 37.44051454891415
+   },
+   {
+    "mode": "holding the crouch",
+    "W": 92.03884284251174,
+    "minutes": 11.577720526358151
+   }
+  ],
+  "landing_energy_J_100mm": 3.5514121823623954,
+  "regen_note": "at landing speeds the back-EMF is below the I R drop, so most landing energy turns into winding heat",
+  "bus_rise_if_10pct_returns_V": 8.446410006894833,
+  "capacitance_F": 0.002,
+  "pack_max_A_120C_claim": 180,
+  "sag_at_60A_V": 3.3
+ },
+ "gears": {
+  "at_15A": {
+   "S": 12,
+   "P": 21,
+   "R": 54,
+   "module": 1.0,
+   "face_mm": 10.8,
+   "ratio": 5.5,
+   "centre_mm": 16.5,
+   "ring_pd_mm": 54.0,
+   "housing_od_mm": 62.5,
+   "tooth_N": 22.87852306945996,
+   "sun_MPa": 8.646456186492804,
+   "planet_MPa": 6.5180977405868825,
+   "ring_MPa": 5.126770972146024,
+   "hertz_MPa": 36.9127315461753,
+   "contact_ratio_sun": 1.3244223537869153,
+   "contact_ratio_ring": 1.8178823916708338,
+   "backlash_deg": 0.5941784542097427,
+   "planet_pin_N": 45.75704613891992,
+   "rpm_planet_rel": 0.5714285714285714
+  },
+  "at_20A": {
+   "S": 12,
+   "P": 21,
+   "R": 54,
+   "module": 1.0,
+   "face_mm": 10.8,
+   "ratio": 5.5,
+   "centre_mm": 16.5,
+   "ring_pd_mm": 54.0,
+   "housing_od_mm": 62.5,
+   "tooth_N": 30.504697425946603,
+   "sun_MPa": 11.528608248657068,
+   "planet_MPa": 8.690796987449174,
+   "ring_MPa": 6.83569462952803,
+   "hertz_MPa": 42.623150989417404,
+   "contact_ratio_sun": 1.3244223537869153,
+   "contact_ratio_ring": 1.8178823916708338,
+   "backlash_deg": 0.5941784542097427,
+   "planet_pin_N": 61.009394851893205,
+   "rpm_planet_rel": 0.5714285714285714
+  },
+  "ABS_limit_MPa": 33.0,
+  "ABS_fatigue_guess_MPa": 10.0,
+  "sf_static_planet": 5.062826811343384,
+  "sf_fatigue_planet": 1.5341899428313284,
+  "sun_yield_MPa_EN8": 465.0,
+  "sf_sun": 53.779258226787405,
+  "pitch_line_mps_3000rpm": 1.8849555921538759,
+  "bearing_623_N": 22.87852306945996,
+  "bearing_623_C0_N": 224.0,
+  "verdict": "static strength is fine, wear and heat of ABS planets are not proven. Grease them, inspect after 2 h and keep a printed spare set. Nylon or POM planets are the first upgrade."
+ },
+ "parts": {
+  "spring": {
+   "max_force_N": 58.05004245182246,
+   "shear_MPa": 838.0775419599685,
+   "music_wire_allow_MPa": 900.0,
+   "sf": 1.073886311158293
+  },
+  "rod": {
+   "force_N": 157.25770819723633,
+   "stress_MPa": 3.4946157377163627,
+   "buckling_N": 2837.51126531319,
+   "sf_buckling": 18.043702263257686
+  },
+  "bolts": {
+   "output_M3_shear_N_each": 50.44549178340519,
+   "note": "6 x M3 class 12.9 or A2-70, shear capacity above 1.5 kN each"
+  },
+  "bearings": {
+   "b6806_radial_N": 61.26091545455481,
+   "b6806_C0_N": 2900.0,
+   "note": "C0 values are typical catalogue figures"
+  },
+  "fea": {
+   "T01": {
+    "load": "knee bearing reaction with lateral wheel offset, clamped at the hip output",
+    "printed_p999_MPa": 14.144590672460504,
+    "printed_disp_mm": 3.0857262743778278,
+    "print_factor": 1.4187809406958554,
+    "sf_strong": 2.3330473651846955,
+    "sf_layers": 1.6262553473983856,
+    "mesh_change_percent": 1.3394090909447876
+   },
+   "S01": {
+    "load": "wheel load at the output bearing, shin with motor plate and gear housing bonded, clamped at the shin lever",
+    "printed_p999_MPa": 10.719076258151345,
+    "printed_disp_mm": 3.153258739539382,
+    "print_factor": 1.2877581886924339,
+    "sf_strong": 3.078623493783345,
+    "sf_layers": 3.103172550133383,
+    "mesh_change_percent": -2.0716898541839335
+   },
+   "L01": {
+    "load": "same rod force, perpendicular to the crank",
+    "printed_p999_MPa": 28.91910731783781,
+    "printed_disp_mm": 0.010775674521515463,
+    "print_factor": 1.0,
+    "sf_strong": 9.543863057963701,
+    "sf_layers": 16.062319593543275,
+    "mesh_change_percent": 7.175332033649817
+   },
+   "L05": {
+    "load": "rod and spring force on the lever pin, rod plane 8 mm outboard",
+    "printed_p999_MPa": 25.499765731984823,
+    "printed_disp_mm": 0.019484764096359276,
+    "print_factor": 1.0,
+    "sf_strong": 10.82362884823715,
+    "sf_layers": 17.233168705279684,
+    "mesh_change_percent": 1.3038867894411332
+   },
+   "A08": {
+    "load": "planet pin forces at 15 A motor current, load taken at half the front carrier",
+    "printed_p999_MPa": 5.31541287432332,
+    "printed_disp_mm": 0.020374244965702566,
+    "print_factor": 1.0,
+    "sf_strong": 6.208360626022127,
+    "sf_layers": 4.192636221255568,
+    "mesh_change_percent": -0.7737361950532318
+   },
+   "W01": {
+    "load": "radial contact load with side load, shared by a 50 degree arc under the 6 mm tread",
+    "printed_p999_MPa": 5.131355011545541,
+    "printed_disp_mm": 0.7560010835520886,
+    "print_factor": 1.0,
+    "sf_strong": 6.431049873912456,
+    "sf_layers": 9.172529743393119,
+    "mesh_change_percent": -2.3183562204078467
+   },
+   "B01": {
+    "load": "hip bearing reaction with the full sideways couple; side plate and lower deck from CAD, gear housing, motor can with foot and motor plate as plain rings, all bonded; deck clamped on the robot centre plane, plate top held sideways at the two power shelf screws",
+    "printed_p999_MPa": 15.985770710694304,
+    "printed_disp_mm": 4.708643247113943,
+    "print_factor": 1.0,
+    "sf_strong": 2.0643358770261457,
+    "sf_layers": 1.1959674330440897,
+    "mesh_change_percent": -1.2508116990226692
+   }
+  }
+ },
+ "architecture": [
+  [
+   "Serial, knee motor on the knee",
+   0.04778128638134398,
+   52.9060176959633,
+   "direct",
+   0,
+   "low",
+   "poor",
+   "exact in URDF"
+  ],
+  [
+   "Serial, knee motor on thigh top with belt 1:1",
+   0.041329286381343984,
+   52.9060176959633,
+   "belt stretch",
+   1500,
+   "medium",
+   "fair",
+   "exact in URDF"
+  ],
+  [
+   "Both in torso, belt to knee (codex A0 idea)",
+   0.040581286381343985,
+   77.24850526952758,
+   "belt stretch, idlers",
+   2600,
+   "medium",
+   "good",
+   "coupling needed"
+  ],
+  [
+   "Five-bar, two hip motors, wheel motor at foot",
+   0.041406286381343985,
+   77.24850526952758,
+   "extra pivots",
+   1800,
+   "medium",
+   "good",
+   "closed loop"
+  ],
+  [
+   "Coaxial hollow shaft",
+   0.040581286381343985,
+   77.24850526952758,
+   "direct",
+   5000,
+   "high",
+   "good",
+   "coupling needed"
+  ],
+  [
+   "CHOSEN: both in torso, double parallelogram + spring",
+   0.040281286381343984,
+   3.859400101613129,
+   "rod bearings only",
+   3300,
+   "medium",
+   "good",
+   "coupling + spring, error below 2 percent"
+  ],
+  [
+   "Same without spring",
+   0.040281286381343984,
+   77.24850526952758,
+   "rod bearings only",
+   2800,
+   "medium",
+   "good",
+   "coupling"
+  ]
+ ],
+ "capabilities": [
+  [
+   "Self-balance",
+   "expected",
+   "LQR model recovers 30 deg pitch and a 7.5 N s push with real torque limits",
+   "calculated"
+  ],
+  [
+   "Stand still",
+   "expected",
+   "2.8 A in the knee motor, 8 W copper heat in total with the spring (154 W without)",
+   "calculated"
+  ],
+  [
+   "Roll forward and back",
+   "expected",
+   "about 5.9 m/s top speed, 4.7 m/s2",
+   "calculated"
+  ],
+  [
+   "Turn",
+   "expected",
+   "differential wheel torque, sideways tipping starts at 3.2 m/s2",
+   "calculated"
+  ],
+  [
+   "Variable height",
+   "expected",
+   "336 to 500 mm overall height",
+   "calculated"
+  ],
+  [
+   "Squat",
+   "expected, time limited",
+   "deep crouch needs 7.4 A in the knee motors, above the 4 A continuous rating",
+   "calculated"
+  ],
+  [
+   "Step (lift one leg)",
+   "only while rolling or for an instant",
+   "six joints have no hip roll, so the robot cannot shift its weight over one wheel. Single-leg stance is dynamic only",
+   "calculated"
+  ],
+  [
+   "Small obstacles",
+   "expected, small",
+   "9 mm kerb from standstill on wheel torque alone, more with speed and leg compliance",
+   "calculated"
+  ],
+  [
+   "Jump",
+   "about 50 mm",
+   "55 mm COM rise on a vertical rail at 15 A, 25 mm at 10 A. 100 mm and more is out of reach",
+   "simulation"
+  ],
+  [
+   "Land",
+   "to 100 mm drop",
+   "100 mm drop absorbed without hitting the knee stop (5.4 body weights), 150 mm hits the stop",
+   "simulation"
+  ],
+  [
+   "Disturbance recovery",
+   "expected, limited",
+   "push up to 7.5 N s at the COM, uses 0.4 m of floor",
+   "calculated"
+  ],
+  [
+   "Front or back flip",
+   "not possible with Design A",
+   "needs 88 mm rise, the robot has 55 mm. Simulation research task only",
+   "calculated"
+  ],
+  [
+   "Get up after a fall",
+   "not proven",
+   "static reach check only, see results.json. Hand restart is the plan until a policy proves otherwise",
+   "calculated"
+  ]
+ ]
+}

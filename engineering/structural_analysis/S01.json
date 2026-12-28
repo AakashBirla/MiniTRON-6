@@ -1,0 +1,59 @@
+{
+ "part": "S01",
+ "load": "wheel load at the output bearing, shin with motor plate and gear housing bonded, clamped at the shin lever",
+ "material": {
+  "E": 1900.0,
+  "nu": 0.36,
+  "limit": 33.0,
+  "weak": 18.0,
+  "note": "typical printed ABS, estimate: 33 MPa along beads, 18 MPa across layers"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 12.0,
+   "tets": 49851,
+   "dofs": 263877,
+   "volume_mm3": 106294.96771455681,
+   "p99_MPa": 5.951167853161173,
+   "p999_MPa": 8.499918861654612,
+   "layer_p999_MPa": 4.476727033818273,
+   "peak_MPa": 18.052160252788504,
+   "peak_at_mm": [
+    -8.7,
+    74.0,
+    -124.2
+   ],
+   "disp_mm": 2.4111870986388433,
+   "reaction_error_N": 2.2347546492336127e-08,
+   "solve_s": 10.2
+  },
+  {
+   "size_mm": 8.0,
+   "tets": 57366,
+   "dofs": 301605,
+   "volume_mm3": 105548.5859507903,
+   "p99_MPa": 5.902792936913541,
+   "p999_MPa": 8.323826904983846,
+   "layer_p999_MPa": 4.504351358407124,
+   "peak_MPa": 18.713625989679443,
+   "peak_at_mm": [
+    -11.6,
+    74.0,
+    -125.4
+   ],
+   "disp_mm": 2.448641963396205,
+   "reaction_error_N": 1.8701504455352056e-08,
+   "solve_s": 14.6
+  }
+ ],
+ "print_factor": 1.2877581886924339,
+ "printed_p999_MPa": 10.719076258151345,
+ "printed_disp_mm": 3.153258739539382,
+ "sf_strong": 3.078623493783345,
+ "sf_layers": 3.103172550133383,
+ "mesh_change_percent": -2.0716898541839335,
+ "step_sha256": "219a55548d31ade974a02542a94a4f4f3d794f8dd3b94c74271fb4e7025d6328"
+}

@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="532.8pt" viewBox="0 0 792 532.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 532.8 
+L 792 532.8 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18 169.2 
+L 385.2 169.2 
+Q 388.8 169.2 388.8 165.6 
+L 388.8 39.6 
+Q 388.8 36 385.2 36 
+L 18 36 
+Q 14.4 36 14.4 39.6 
+L 14.4 165.6 
+Q 14.4 169.2 18 169.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 406.8 169.2 
+L 774 169.2 
+Q 777.6 169.2 777.6 165.6 
+L 777.6 39.6 
+Q 777.6 36 774 36 
+L 406.8 36 
+Q 403.2 36 403.2 39.6 
+L 403.2 165.6 
+Q 403.2 169.2 406.8 169.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f2f4f6; stroke: #7b8794; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 18 244.8 
+L 126 244.8 
+Q 129.6 244.8 129.6 241.2 
+L 129.6 208.08 
+Q 129.6 204.48 126 204.48 
+L 18 204.48 
+Q 14.4 204.48 14.4 208.08 
+L 14.4 241.2 
+Q 14.4 244.8 18 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 18 349.2 
+L 126 349.2 
+Q 129.6 349.2 129.6 345.6 
+L 129.6 284.4 
+Q 129.6 280.8 126 280.8 
+L 18 280.8 
+Q 14.4 280.8 14.4 284.4 
+L 14.4 345.6 
+Q 14.4 349.2 18 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #fdf3e1; stroke: #b9770e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 147.6 244.8 
+L 255.6 244.8 
+Q 259.2 244.8 259.2 241.2 
+L 259.2 208.08 
+Q 259.2 204.48 255.6 204.48 
+L 147.6 204.48 
+Q 144 204.48 144 208.08 
+L 144 241.2 
+Q 144 244.8 147.6 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 147.6 349.2 
+L 255.6 349.2 
+Q 259.2 349.2 259.2 345.6 
+L 259.2 284.4 
+Q 259.2 280.8 255.6 280.8 
+L 147.6 280.8 
+Q 144 280.8 144 284.4 
+L 144 345.6 
+Q 144 349.2 147.6 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #ffffff; stroke: #1c2330; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 147.6 442.8 
+L 255.6 442.8 
+Q 259.2 442.8 259.2 439.2 
+L 259.2 403.2 
+Q 259.2 399.6 255.6 399.6 
+L 147.6 399.6 
+Q 144 399.6 144 403.2 
+L 144 439.2 
+Q 144 442.8 147.6 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 277.2 244.8 
+L 385.2 244.8 
+Q 388.8 244.8 388.8 241.2 
+L 388.8 208.08 
+Q 388.8 204.48 385.2 204.48 
+L 277.2 204.48 
+Q 273.6 204.48 273.6 208.08 
+L 273.6 241.2 
+Q 273.6 244.8 277.2 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 277.2 349.2 
+L 385.2 349.2 
+Q 388.8 349.2 388.8 345.6 
+L 388.8 284.4 
+Q 388.8 280.8 385.2 280.8 
+L 277.2 280.8 
+Q 273.6 280.8 273.6 284.4 
+L 273.6 345.6 
+Q 273.6 349.2 277.2 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #ffffff; stroke: #1c2330; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 277.2 442.8 
+L 385.2 442.8 
+Q 388.8 442.8 388.8 439.2 
+L 388.8 403.2 
+Q 388.8 399.6 385.2 399.6 
+L 277.2 399.6 
+Q 273.6 399.6 273.6 403.2 
+L 273.6 439.2 
+Q 273.6 442.8 277.2 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 406.8 244.8 
+L 514.8 244.8 
+Q 518.4 244.8 518.4 241.2 
+L 518.4 208.08 
+Q 518.4 204.48 514.8 204.48 
+L 406.8 204.48 
+Q 403.2 204.48 403.2 208.08 
+L 403.2 241.2 
+Q 403.2 244.8 406.8 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 406.8 349.2 
+L 514.8 349.2 
+Q 518.4 349.2 518.4 345.6 
+L 518.4 284.4 
+Q 518.4 280.8 514.8 280.8 
+L 406.8 280.8 
+Q 403.2 280.8 403.2 284.4 
+L 403.2 345.6 
+Q 403.2 349.2 406.8 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #ffffff; stroke: #1c2330; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 406.8 442.8 
+L 514.8 442.8 
+Q 518.4 442.8 518.4 439.2 
+L 518.4 403.2 
+Q 518.4 399.6 514.8 399.6 
+L 406.8 399.6 
+Q 403.2 399.6 403.2 403.2 
+L 403.2 439.2 
+Q 403.2 442.8 406.8 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 536.4 244.8 
+L 644.4 244.8 
+Q 648 244.8 648 241.2 
+L 648 208.08 
+Q 648 204.48 644.4 204.48 
+L 536.4 204.48 
+Q 532.8 204.48 532.8 208.08 
+L 532.8 241.2 
+Q 532.8 244.8 536.4 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 536.4 349.2 
+L 644.4 349.2 
+Q 648 349.2 648 345.6 
+L 648 284.4 
+Q 648 280.8 644.4 280.8 
+L 536.4 280.8 
+Q 532.8 280.8 532.8 284.4 
+L 532.8 345.6 
+Q 532.8 349.2 536.4 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #ffffff; stroke: #1c2330; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 536.4 442.8 
+L 644.4 442.8 
+Q 648 442.8 648 439.2 
+L 648 403.2 
+Q 648 399.6 644.4 399.6 
+L 536.4 399.6 
+Q 532.8 399.6 532.8 403.2 
+L 532.8 439.2 
+Q 532.8 442.8 536.4 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 666 244.8 
+L 774 244.8 
+Q 777.6 244.8 777.6 241.2 
+L 777.6 208.08 
+Q 777.6 204.48 774 204.48 
+L 666 204.48 
+Q 662.4 204.48 662.4 208.08 
+L 662.4 241.2 
+Q 662.4 244.8 666 244.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #e8f6ee; stroke: #1e8449; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 666 349.2 
+L 774 349.2 
+Q 777.6 349.2 777.6 345.6 
+L 777.6 284.4 
+Q 777.6 280.8 774 280.8 
+L 666 280.8 
+Q 662.4 280.8 662.4 284.4 
+L 662.4 345.6 
+Q 662.4 349.2 666 349.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #ffffff; stroke: #1c2330; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 18 442.8 
+L 126 442.8 
+Q 129.6 442.8 129.6 439.2 
+L 129.6 403.2 
+Q 129.6 399.6 126 399.6 
+L 18 399.6 
+Q 14.4 399.6 14.4 403.2 
+L 14.4 439.2 
+Q 14.4 442.8 18 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 666 442.8 
+L 713.52 442.8 
+Q 717.12 442.8 717.12 439.2 
+L 717.12 403.2 
+Q 717.12 399.6 713.52 399.6 
+L 666 399.6 
+Q 662.4 399.6 662.4 403.2 
+L 662.4 439.2 
+Q 662.4 442.8 666 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 726.48 442.8 
+L 774 442.8 
+Q 777.6 442.8 777.6 439.2 
+L 777.6 403.2 
+Q 777.6 399.6 774 399.6 
+L 726.48 399.6 
+Q 722.88 399.6 722.88 403.2 
+L 722.88 439.2 
+Q 722.88 442.8 726.48 442.8 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f3ebf8; stroke: #6c3483; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 18 511.2 
+L 774 511.2 
+Q 777.6 511.2 777.6 507.6 
+L 777.6 464.4 
+Q 777.6 460.8 774 460.8 
+L 18 460.8 
+Q 14.4 460.8 14.4 464.4 
+L 14.4 507.6 
+Q 14.4 511.2 18 511.2 
+z
+" clip-path="url(#p71fd970f5f)" style="fill: #f2f4f6; stroke: #7b8794; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 129.6 216 
+L 144 216 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 129.6 233.28 
+L 144 233.28 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 72 244.8 
+L 72 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 259.2 216 
+L 273.6 216 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 259.2 233.28 
+L 273.6 233.28 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 201.6 244.8 
+L 201.6 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 201.6 349.2 
+L 201.6 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 388.8 216 
+L 403.2 216 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 388.8 233.28 
+L 403.2 233.28 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 331.2 244.8 
+L 331.2 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 331.2 349.2 
+L 331.2 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 518.4 216 
+L 532.8 216 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 518.4 233.28 
+L 532.8 233.28 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 460.8 244.8 
+L 460.8 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 460.8 349.2 
+L 460.8 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 648 216 
+L 662.4 216 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 648 233.28 
+L 662.4 233.28 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 590.4 244.8 
+L 590.4 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 590.4 349.2 
+L 590.4 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 720 244.8 
+L 720 280.8 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #1e8449; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 72 349.2 
+L 72 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 686.88 349.2 
+L 686.88 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 753.12 349.2 
+L 753.12 399.6 
+" clip-path="url(#p71fd970f5f)" style="fill: none; stroke: #6c3483; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2330" x="14.4" y="20.729219" transform="rotate(-0 14.4 20.729219)">2  Communication: one CAN bus, one SPI bus per encoder</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="66.550703" transform="rotate(-0 201.6 66.550703)">Frames on the bus (1 Mbit/s, 11-bit ID)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(94.997383 77.320469)">0x010  stop or go, 20 Hz and at once on a change</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(152.054961 88.370469)">0x018  homing request</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(82.916758 99.420469)">0x020, 0x021  current commands left and right, 400 Hz</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(75.396914 110.470469)">0x101 to 0x106  angle, speed, current of each axis, 400 Hz</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(141.284531 121.835234)">0x040  master status, 10 Hz</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(79.358047 132.570469)">0x201 to 0x206  bus voltage, temperatures, faults, 10 Hz</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(85.783516 143.620469)">bus load 44 % with worst-case bit stuffing (calculated)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="72.618906" transform="rotate(-0 590.4 72.618906)">Rules</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(449.663242 82.845469)">Daisy chain in the order drawn, no branches longer than 100 mm.</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(442.430273 93.895469)">120 Ω only at the two ends. Remove it from the four middle modules.</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(472.445898 104.945469)">Measure 60 Ω between CANH and CANL with power off.</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(474.483906 116.818906)">Each module takes 3.3 V and GND from its own board.</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(481.323086 127.045469)">Only CANH and CANL run between boards, twisted.</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(474.214297 138.095469)">Keep encoder cables 20 mm away from motor phases.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="72" y="222.208867" transform="rotate(-0 72 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="72" y="233.333906" transform="rotate(-0 72 233.333906)">120 Ω fitted</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="77.76" y="265.25125" transform="rotate(-0 77.76 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="72" y="301.463086" transform="rotate(-0 72 301.463086)">Master</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(36.296016 312.643906)">ESP32 DevKit V1</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(35.210938 323.185234)">TX IO17, RX IO16</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(29.745039 334.235234)">SDA IO21, SCL IO22</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="222.208867" transform="rotate(-0 201.6 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="233.333906" transform="rotate(-0 201.6 233.333906)">120 Ω removed</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="207.36" y="265.25125" transform="rotate(-0 207.36 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="300.737266" transform="rotate(-0 201.6 300.737266)">Left leg A</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(168.230195 311.74543)">MKS Mega, ID 1</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(164.810937 323.185234)">TX IO17, RX IO16</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(168.27668 333.84543)">IO26 IO27 open</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(207.36 372.111875)">SPI 4 MHz</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(207.36 382.511875)">IO18 19 23 5</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="418.768867" transform="rotate(-0 201.6 418.768867)">MT6816</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="201.6" y="429.070469" transform="rotate(-0 201.6 429.070469)">hip motor</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="331.2" y="222.208867" transform="rotate(-0 331.2 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="331.2" y="233.333906" transform="rotate(-0 331.2 233.333906)">120 Ω removed</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="336.96" y="265.25125" transform="rotate(-0 336.96 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="331.2" y="300.737266" transform="rotate(-0 331.2 300.737266)">Left leg B</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(297.830195 311.74543)">MKS Mega, ID 2</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(294.410937 323.185234)">TX IO17, RX IO16</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(304.479453 334.668867)">IO26 to GND</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(336.96 372.111875)">SPI 4 MHz</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(336.96 382.511875)">IO18 19 23 5</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="331.2" y="418.768867" transform="rotate(-0 331.2 418.768867)">MT6816</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="331.2" y="429.893906" transform="rotate(-0 331.2 429.893906)">knee motor</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="460.8" y="222.208867" transform="rotate(-0 460.8 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="460.8" y="233.333906" transform="rotate(-0 460.8 233.333906)">120 Ω removed</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="466.56" y="265.25125" transform="rotate(-0 466.56 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="460.8" y="300.737266" transform="rotate(-0 460.8 300.737266)">Right leg A</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(427.430195 311.74543)">MKS Mega, ID 3</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(424.010937 323.185234)">TX IO17, RX IO16</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(434.079453 334.668867)">IO27 to GND</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(466.56 372.111875)">SPI 4 MHz</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(466.56 382.511875)">IO18 19 23 5</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="460.8" y="418.768867" transform="rotate(-0 460.8 418.768867)">MT6816</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="460.8" y="429.070469" transform="rotate(-0 460.8 429.070469)">hip motor</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="222.208867" transform="rotate(-0 590.4 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="233.333906" transform="rotate(-0 590.4 233.333906)">120 Ω removed</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="596.16" y="265.25125" transform="rotate(-0 596.16 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="300.737266" transform="rotate(-0 590.4 300.737266)">Right leg B</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(557.030195 311.74543)">MKS Mega, ID 4</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(553.610937 323.185234)">TX IO17, RX IO16</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(552.321328 334.668867)">IO26 IO27 to GND</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(596.16 372.111875)">SPI 4 MHz</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(596.16 382.511875)">IO18 19 23 5</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="418.768867" transform="rotate(-0 590.4 418.768867)">MT6816</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="590.4" y="429.893906" transform="rotate(-0 590.4 429.893906)">knee motor</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="720" y="222.208867" transform="rotate(-0 720 222.208867)">SN65HVD230</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="720" y="233.333906" transform="rotate(-0 720 233.333906)">120 Ω fitted</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e8449" x="725.76" y="265.25125" transform="rotate(-0 725.76 265.25125)">TX, RX</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="720" y="307.118906" transform="rotate(-0 720 307.118906)">Wheels</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(675.147227 317.735273)">MKS V2.0, ID 5 and 6</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(683.210938 328.710234)">TX IO17, RX IO16</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6c3483" x="77.76" y="377.3825" transform="rotate(-0 77.76 377.3825)">I2C 400 kHz</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="72" y="418.843906" transform="rotate(-0 72 418.843906)">MPU-6050 class</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="72" y="429.893906" transform="rotate(-0 72 429.893906)">address 0x68</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(705.310625 372.111875)">two SPI</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6c3483" transform="translate(707.625 382.51625)">1 MHz</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="689.76" y="418.911875" transform="rotate(-0 689.76 418.911875)">MT6816</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="689.76" y="429.3825" transform="rotate(-0 689.76 429.3825)">left wheel</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="750.24" y="418.911875" transform="rotate(-0 750.24 418.911875)">MT6816</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="750.24" y="428.6075" transform="rotate(-0 750.24 428.6075)">right wheel</text>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c2330" x="396" y="477.575703" transform="rotate(-0 396 477.575703)">Time chain, 400 Hz</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(73.636172 488.345469)">IMU read 0.5 ms, filter and controller below 0.1 ms, two command frames 0.27 ms, six answers 0.8 ms: about 1.7 ms of the 2.5 ms period (calculated).</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #1c2330" transform="translate(255.482383 499.395469)">A driver that hears no command for 25 ms switches its torque off.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p71fd970f5f">
+   <rect x="0" y="0" width="792" height="532.8"/>
+  </clipPath>
+ </defs>
+</svg>

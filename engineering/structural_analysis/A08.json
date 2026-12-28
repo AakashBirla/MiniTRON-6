@@ -1,0 +1,59 @@
+{
+ "part": "A08",
+ "load": "planet pin forces at 15 A motor current, load taken at half the front carrier",
+ "material": {
+  "E": 1900.0,
+  "nu": 0.36,
+  "limit": 33.0,
+  "weak": 18.0,
+  "note": "typical printed ABS, estimate: 33 MPa along beads, 18 MPa across layers"
+ },
+ "contact_force_N": 192.58195329562753,
+ "knee_force_N": 140.31374187248147,
+ "lever_force_N": 157.25770819723633,
+ "runs": [
+  {
+   "size_mm": 3.0,
+   "tets": 9506,
+   "dofs": 52101,
+   "volume_mm3": 12883.639004639976,
+   "p99_MPa": 2.9133631835785385,
+   "p999_MPa": 5.356860845604396,
+   "layer_p999_MPa": 4.0810260324107395,
+   "peak_MPa": 7.814292721344928,
+   "peak_at_mm": [
+    14.8,
+    48.3,
+    -0.1
+   ],
+   "disp_mm": 0.0202583073776215,
+   "reaction_error_N": 1.7889415060012748e-12,
+   "solve_s": 1.8
+  },
+  {
+   "size_mm": 2.0,
+   "tets": 15213,
+   "dofs": 80745,
+   "volume_mm3": 12950.51719637164,
+   "p99_MPa": 3.0171456396993785,
+   "p999_MPa": 5.31541287432332,
+   "layer_p999_MPa": 4.293241543052248,
+   "peak_MPa": 7.783956442835754,
+   "peak_at_mm": [
+    14.8,
+    48.3,
+    -0.1
+   ],
+   "disp_mm": 0.020374244965702566,
+   "reaction_error_N": 2.4854558661732904e-12,
+   "solve_s": 5.5
+  }
+ ],
+ "print_factor": 1.0,
+ "printed_p999_MPa": 5.31541287432332,
+ "printed_disp_mm": 0.020374244965702566,
+ "sf_strong": 6.208360626022127,
+ "sf_layers": 4.192636221255568,
+ "mesh_change_percent": -0.7737361950532318,
+ "step_sha256": "d5a609f680d9e448ff7e63df988ae35e543ba73f3d6f1ce92ae19752fd0404a3"
+}

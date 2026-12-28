@@ -1,0 +1,29 @@
+file,name,qty,bed_x_mm,bed_y_mm,height_mm,overhang_mm2,supports,brim,walls_0.45mm,skins,infill,pattern,part_g,filament_g_with_supports,time_h_estimate,filament_INR,note
+A04,Planet gear 21T module 1,18,22.5,22.4,10.8,39,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,2.9,3.0,0.4,2.5,"Teeth must be round and smooth, slow outer wall 30 mm/s"
+A07,Rear planet carrier,6,51.0,51.0,3.4,10,none,none,solid,"5 top, 5 bottom",100%,rectilinear,5.0,5.1,0.3,4.2,Flat
+A08,Output carrier,6,51.0,51.0,24.0,1412,tree supports,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,13.5,15.6,1.4,13.0,"Posts up, solid"
+A10,Gear housing with 54T ring,6,64.0,64.0,24.9,1576,tree supports,5 mm brim,4,"5 top, 5 bottom",60%,gyroid,25.5,29.5,2.0,24.5,"Teeth vertical, seam between two teeth, slow outer wall"
+A11,Motor can,4,65.6,58.4,24.0,160,"small, tree",5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,14.8,15.7,1.4,13.0,Open side up
+A15,Encoder cap,6,44.0,56.4,5.7,44,none,none,solid,"5 top, 5 bottom",100%,rectilinear,5.7,5.8,0.4,4.8,
+B01L,Torso side plate,1,120.3,149.1,9.6,80,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,43.4,44.7,2.3,37.1,"Flat, largest side on the bed"
+B01R,Torso side plate,1,120.3,149.1,9.6,80,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,43.4,44.7,2.3,37.1,"Flat, largest side on the bed"
+B02,Lower deck and battery cradle,1,115.0,110.8,24.2,9877,tree supports,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,59.1,68.5,3.7,56.8,Cradle up
+B03,Electronics frame,1,68.0,88.5,62.5,5324,tree supports,5 mm brim,4,"5 top, 5 bottom",80%,gyroid,38.3,44.5,3.7,36.9,"Top tray on the bed, posts up"
+B04,Power shelf,1,42.2,110.6,8.6,0,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,12.5,12.8,0.8,10.6,
+B05,Nose shell with visor,1,153.6,125.0,43.5,9932,tree supports,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,57.3,66.5,4.2,55.1,"Nose up, tree supports inside"
+B06,Rear battery door,1,47.3,91.3,2.4,0,none,none,solid,"5 top, 5 bottom",100%,rectilinear,9.3,9.6,0.5,7.9,
+B07,Torso hood,1,110.0,125.0,101.3,4870,tree supports,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,96.8,112.3,7.8,93.2,Roof down on the bed
+B08,Roof rail,2,72.0,6.5,4.2,0,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,1.5,1.6,0.2,1.3,
+B09,Side handle,2,62.0,24.5,9.8,607,"small, tree",5 mm brim,4,"5 top, 5 bottom",60%,gyroid,5.8,6.1,0.5,5.1,
+B10,Knee drive cover,2,70.0,70.0,18.9,828,"small, tree",none,solid,"5 top, 5 bottom",100%,rectilinear,15.1,16.0,1.2,13.3,
+B11,Visor strip,1,9.0,104.0,3.3,699,"small, tree",5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,1.2,1.3,0.1,1.0,
+B12,"Driver card plate, single boards",2,10.4,101.5,65.9,553,"small, tree",5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,10.7,11.3,2.3,9.4,
+B13,"Driver card plate, dual board",1,10.4,70.0,65.9,308,"small, tree",5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,8.4,8.9,2.2,7.4,
+S01L,Shin with wheel motor can,1,193.8,61.5,26.4,3289,tree supports,5 mm brim,4,"5 top, 5 bottom",40%,gyroid,55.5,64.3,3.6,53.4,Load runs along the layers
+S01R,Shin with wheel motor can,1,193.8,61.5,26.4,3289,tree supports,5 mm brim,4,"5 top, 5 bottom",40%,gyroid,55.5,64.3,3.6,53.4,Load runs along the layers
+T01L,Thigh beam,1,193.9,57.9,27.8,1348,tree supports,5 mm brim,4,"5 top, 5 bottom",55%,gyroid,76.7,88.9,4.7,73.8,Load runs along the layers
+T01R,Thigh beam,1,193.9,57.9,27.8,1348,tree supports,5 mm brim,4,"5 top, 5 bottom",55%,gyroid,76.7,88.9,4.7,73.8,Load runs along the layers
+T02L,Inner knee cheek,1,123.8,41.5,7.5,0,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,11.4,11.8,0.7,9.8,
+T02R,Inner knee cheek,1,123.8,41.5,7.5,0,none,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,11.4,11.8,0.7,9.8,
+T03,Hip drum cap,2,54.0,54.0,9.2,845,"small, tree",none,solid,"5 top, 5 bottom",100%,rectilinear,13.0,13.7,0.9,11.4,
+W01,"Wheel rim, split spoke",2,115.0,115.0,28.5,4679,tree supports,5 mm brim,solid,"5 top, 5 bottom",100%,rectilinear,74.0,85.9,4.6,71.3,"Hub face up, round tread seat"
